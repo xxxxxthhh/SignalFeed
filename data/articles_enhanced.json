@@ -110063,5 +110063,97 @@
       "analysis_input_chars": 786,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "If Europe does not support the ICC, then what good is Europe?",
+    "link": "https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/",
+    "content": "The US threats against the International Crime Court are vile:\nWashington has denounced the court over arrest warrants issued for Israeli officials including Prime Minister Benjamin Netanyahu, and an investigation into actions of US soldiers in Afghanistan, which the ICC says is &ldquo;deprioritized.&rdquo; The US sanctions, designed to stifle the ICC’s ability to operate, ⁠will take ​effect in April 2027. Rubio suggested that if the court tried to enforce its rulings against Americans, Washington would respond with force.",
+    "description": "The US threats against the International Crime Court are vile: Washington has denounced the court over arrest warrants issued for Israeli officials including Prime Minister Benjamin Netanyahu, and an investigation into actions of US soldiers in Afghanistan, which the ICC says is &ldquo;deprioritized.&rdquo; The US sanctions, designed to stifle the ICC’s ability to operate, ⁠will take ​effect in April 2027. Rubio suggested that if the court tried to enforce its rulings against Americans, Washingt",
+    "is_fulltext": false,
+    "source": "Bert Hubert's writings",
+    "pub_date": "Sun, 06 Dec 2026 11:25:00 +0100",
+    "fetched_at": "2026-12-06T20:11:46.892142",
+    "url_hash": "01d9c4b2118245942c7b3842be7e3739",
+    "ai_enhanced": {
+      "tags": [
+        "其他"
+      ],
+      "summary": "文章批评美国对国际刑事法院的威胁与制裁，并质疑若欧洲不支持ICC，欧洲自身的价值和立场何在。",
+      "key_points": [
+        "美国因ICC对以色列官员发逮捕令及调查美军而谴责该法院。",
+        "美国制裁旨在削弱ICC运作能力，将于2027年4月生效。",
+        "卢比奥暗示若ICC对美国公民执行裁决，美方将以武力回应。"
+      ],
+      "analysis": [
+        "文章将美国施压ICC视为对国际法治的挑战，欧洲的立场因此成为检验其价值观的试金石。",
+        "若欧洲不抵制美国制裁，ICC的独立性和权威性可能被进一步侵蚀，国际司法合作面临倒退风险。",
+        "材料仅为RSS摘要，缺少欧洲具体回应与后续影响细节，相关判断需谨慎对待。"
+      ],
+      "analysis_source": "summary",
+      "analysis_input_chars": 516,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Goldilocks and Elliptic Curve Cryptography",
+    "link": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+    "content": "<p>Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2<sup><em>n</em></sup> elements provided <em>n</em>/2 bits of security, i.e. would be as hard to break as AES with an <em>n</em>/2 bit key. Now there are rumors that the security level is actually <em>n</em>/3 bits.</p>\n<p>Most elliptic curves currently used in cryptography work over fields with very nearly 2<sup>256</sup> elements, so they have 256-bit keys, and provide 128 bits of security, or maybe only 85 bits of security. It is far beyond any foreseeable resources to break 128-bit security, but 85-bit security could be broken at great expense. See the cost calculations <a href=\"https://www.johndcook.com/blog/2026/12/05/dlp-attack/\">here</a>.</p>\n<p>The NSA is recommending everyone move from 256-bit curves such as <a href=\"https://www.johndcook.com/blog/2019/03/09/curve25519/\">Curve25519</a> and <a href=\"https://www.johndcook.com/blog/2018/08/14/bitcoin-elliptic-curves/\">secp256k1</a> to the 384-bit curve P-384 that they designed. If the rumors of a breakthrough are true, a 384-bit curve would provide as much security as a 256-bit curve used to provide.</p>\n<p>Not everyone is happy with the thought of moving to P-384. One reason is that the NSA designed the curve, and could have put in a backdoor. These concerns were reduced when Anthropic researchers were able to reverse engineer how some of the curve&#8217;s parameters were chosen. More on that <a href=\"https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/\">here</a>. But there are still lingering concerns that the curve has a weakness that only the NSA knows about.</p>\n<p>Another concern is that P-384 is not a <a href=\"https://cr.yp.to/papers/safecurves-20240809.pdf\">safe curve</a>. That is, there are some aspects of the curve that make it delicate to implement securely [1].</p>\n<p>So if not P-384, then what? Many are suggesting a curve called Ed448.</p>\n<h2>Ed448</h2>\n<p>If bigger elliptic curves are better, why not move to an even bigger curve than P-384? The curve Ed448 has 448-bit keys and provides even more security than P-384.</p>\n<p>In general, larger keys lead to slower implementations. However, because ECC can be implemented more <a href=\"https://www.johndcook.com/blog/2019/02/19/addition-on-curve1174/\">efficiently</a> over Edwards curves than over other curves, encryption using the Edwards curve Ed448 is faster than encryption using P-384. And unlike P-384, Ed448 is a Safe Curve.</p>\n<p>The curve Ed448 is approved by NIST in <a href=\"https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf\">SP 800-186</a> and <a href=\"https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.186-5.pdf\">FIPS 186-5</a>.</p>\n<h2>Goldilocks</h2>\n<p>So where does &#8220;Goldilocks&#8221; in the title of this post come from? Ed448 is an elliptic curve over the integers modulo the prime</p>\n<p style=\"padding-left: 40px;\"><em>p</em> = 2<sup>448</sup> − 2<sup>224</sup> − 1.</p>\n<p>The designer of the curve, Mike Hamburg, said he calls this the Goldilocks prime &#8220;because its form defines the golden ratio φ = 2<sup>224</sup>.&#8221; That is, the prime has the form of the polynomial whose root defines the golden ratio</p>\n<p style=\"padding-left: 40px;\">φ² − φ − 1.</p>\n<p>Instead of setting this quadratic polynomial to zero and solving for φ, insert φ = 2<sup>224</sup>.</p>\n<p>Hamburg also argues that Ed448 is just the right size, alluding to the story of Goldilocks and the Three Bears.</p>\n<h2>More details</h2>\n<p>If you&#8217;d like to learn a little more about Ed448, you could read my <a href=\"https://www.johndcook.com/blog/2019/05/12/ed448-goldilocks/\">post</a> on the curve. If you&#8217;d like to learn a lot more about Ed448, you could read Hamburg&#8217;s <a href=\"https://eprint.iacr.org/2015/625.pdf\">paper</a>.</p>\n<p>&nbsp;</p>\n<p>[1] Implementation flaws are a <em>far</em> greater security risk than mathematical weaknesses. For example, RSA with recommended key sizes has remained unbreakable over the years, as far as we know, and yet it has been broken many times due to <a href=\"https://www.johndcook.com/blog/2019/02/11/rsa-duplication-flaws/\">weak implementations</a>.</p>The post <a href=\"https://www.johndcook.com/blog/2026/12/06/ed448/\">Goldilocks and Elliptic Curve Cryptography</a> first appeared on <a href=\"https://www.johndcook.com/blog\">John D. Cook</a>.",
+    "description": "Until very recently, it was widely believed that elliptic curve cryptography (ECC) over a field with about 2n elements provided n/2 bits of security, i.e. would be as hard to break as AES with an n/2 bit key. Now there are rumors that the security level is actually n/3 bits. Most elliptic curves currently used [&#8230;] The post Goldilocks and Elliptic Curve Cryptography first appeared on John D. Cook.",
+    "is_fulltext": true,
+    "source": "John D. Cook",
+    "pub_date": "Sun, 06 Dec 2026 13:49:36 +0000",
+    "fetched_at": "2026-12-06T20:11:22.932799",
+    "url_hash": "4e2eaf1a0aee655133a2b2231034d023",
+    "ai_enhanced": {
+      "tags": [
+        "网络安全",
+        "技术趋势"
+      ],
+      "summary": "文章讨论椭圆曲线密码学安全强度可能从n/2位降至n/3位的传闻，并分析从256位曲线迁移到P-384或Ed448的取舍。",
+      "key_points": [
+        "传闻ECC安全强度仅为密钥长度三分之一，256位曲线或仅提供85位安全。",
+        "NSA推荐迁移至其设计的P-384，但存在后门疑虑和实现安全性担忧。",
+        "Ed448基于Goldilocks素数，速度更快且属于安全曲线，获NIST批准。"
+      ],
+      "analysis": [
+        "若安全强度降级传闻属实，现有256位ECC部署可能需重新评估密钥长度策略。",
+        "曲线选择不仅涉及数学安全，还牵涉设计者信任与实现侧信道风险等工程因素。",
+        "Ed448在性能与安全性间取得平衡，可能成为P-384之外更具吸引力的迁移选项。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 3189,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Every Book I Read in the Last Year",
+    "link": "https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/",
+    "content": "<p>I've read <a href=\"https://shkspr.mobi/blog/library/\">74 books since this time last year</a>. Someone once asked my how I read so much - the boring answer is that I prefer reading to most other things (other than blogging). My eReader can hold more books than I'll ever finish in my lifetime. That's equally comforting and terrifying<sup id=\"fnref:death\"><a href=\"https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/#fn:death\" class=\"footnote-ref\" title=\"More on the Unread Book Event Horizon in a later blog post!\" role=\"doc-noteref\">0</a></sup>.</p>\n\n<p>Here's a pretty montage of all their covers, then we'll get on to the stats.</p>\n\n<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/2026-montage.webp\" alt=\"Collage of books.\" width=\"512\" height=\"886\" class=\"aligncenter\">\n\n<ul>\n<li>Fiction / Non-Fiction: 36:38</li>\n<li>Male authors / Female authors: 32:42</li>\n<li>Average review score: 3.59\n\n<ul>\n<li>Average fiction score: 3.63</li>\n<li>Average non-fiction score: 3.55</li>\n</ul></li>\n<li>Oldest fiction book: <a href=\"https://shkspr.mobi/blog/2026/02/book-review-the-voyage-of-the-space-beagle-by-alfred-elton-van-vogt/\">The Voyage of the Space Beagle by Alfred Elton Van Vogt</a> (1950)</li>\n<li>Oldest non-fiction book: <a href=\"https://shkspr.mobi/blog/2026/03/book-review-the-electronic-criminals-by-robert-farr-1975/\">The Electronic Criminals by Robert Farr</a> (1975)</li>\n</ul>\n\n<p>I strictly alternate between fact and fiction otherwise my brain gets confused<sup id=\"fnref:font\"><a href=\"https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/#fn:font\" class=\"footnote-ref\" title=\"I also read fiction in a sans-serif font and non-fiction with serifs. Some books embed their own fonts which I ignore unless necessary for the plot.\" role=\"doc-noteref\">1</a></sup>. I try to maintain an even gender ratio and I like old books as well as new books.  I <em>mostly</em> <a href=\"https://shkspr.mobi/blog/2025/05/get-alerted-when-your-kobo-wishlist-books-drop-in-price/\">buy eBooks from Kobo</a> now that Amazon has restricted their DRM. I also borrow eBooks from my local library. I'm a member of <a href=\"https://www.netgalley.co.uk/\">NetGalley</a> which allows me to receive advance review copies from some authors.</p>\n\n<p>You can download a <a href=\"https://shkspr.mobi/blog/json/library.json\">JSON file of all my reviews</a> - that contains full reviews as Schema.org structured metadata for nearly 500 books. Feel free to do something interesting with the data - remembering that it is CC BY-SA.</p>\n\n<p>If you like reading about reading, here are previous year-of-reading posts:</p>\n\n<ul>\n<li><a href=\"https://shkspr.mobi/blog/2025/12/all-the-books-ive-read-this-year-2/\">2025</a> - 64 books</li>\n<li><a href=\"https://shkspr.mobi/blog/2024/12/all-the-books-i-read-this-year-2/\">2024</a> - 46 books</li>\n<li><a href=\"https://shkspr.mobi/blog/2023/12/every-book-i-read-this-year/\">2023</a> - 52 books</li>\n<li><a href=\"https://shkspr.mobi/blog/2022/11/all-the-books-i-read-this-year/\">2022</a> - 42 books</li>\n<li><a href=\"https://shkspr.mobi/blog/2021/11/all-the-books-ive-read-this-year/\">2021</a> - 85 books</li>\n<li><a href=\"https://shkspr.mobi/blog/2020/11/a-year-of-only-reading-books-by-women/\">2020</a> - a year when I only read books by women, 42 books</li>\n<li><a href=\"https://shkspr.mobi/blog/2019/11/a-year-of-actually-reading-books/\">2019</a> - 50 books</li>\n</ul>\n\n<p>If you've written a book, please leave a comment and I'll try to read it in 2027.</p>\n\n<div id=\"footnotes\" role=\"doc-endnotes\">\n<hr aria-label=\"Footnotes\">\n<ol start=\"0\">\n\n<li id=\"fn:death\">\n<p>More on the Unread Book Event Horizon in a later blog post!&nbsp;<a href=\"https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/#fnref:death\" class=\"footnote-backref\" role=\"doc-backlink\">↩︎</a></p>\n</li>\n\n<li id=\"fn:font\">\n<p>I also read fiction in a sans-serif font and non-fiction with serifs. Some books embed their own fonts which I ignore unless necessary for the plot.&nbsp;<a href=\"https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/#fnref:font\" class=\"footnote-backref\" role=\"doc-backlink\">↩︎</a></p>\n</li>\n\n</ol>\n</div>\n<img src=\"https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=76002&amp;HTTP_REFERER=RSS\" alt=\"\" width=\"1\" height=\"1\" loading=\"eager\">",
+    "description": "I've read 74 books since this time last year. Someone once asked my how I read so much - the boring answer is that I prefer reading to most other things (other than blogging). My eReader can hold more books than I'll ever finish in my lifetime. That's equally comforting and terrifying. Here's a pretty montage of all their covers, then we'll get on to the stats. Fiction / Non-Fiction: 36:38…",
+    "is_fulltext": true,
+    "source": "Terence Eden’s Blog",
+    "pub_date": "Sun, 06 Dec 2026 12:34:21 +0000",
+    "fetched_at": "2026-12-06T20:11:15.457240",
+    "url_hash": "ee5cf9e087e79249c213cd5328433ef5",
+    "ai_enhanced": {
+      "tags": [
+        "其他",
+        "职业发展"
+      ],
+      "summary": "作者一年内读完74本书，通过严格交替虚构与非虚构、平衡作者性别比例来维持阅读习惯，并公开了近500本书的结构化书评数据供他人使用。",
+      "key_points": [
+        "年度阅读74本，虚构与非虚构比例36:38，男女作者比例32:42，平均评分3.59",
+        "作者严格交替阅读虚构与非虚构作品，并尝试保持性别比例均衡",
+        "作者公开JSON格式书评数据，采用CC BY-SA许可，包含近500本书的结构化元数据"
+      ],
+      "analysis": [
+        "交替阅读虚构与非虚构的策略可帮助读者平衡认知负荷，避免单一类型带来的疲劳或思维定式，值得阅读规划者借鉴。",
+        "公开结构化书评数据（Schema.org元数据、CC BY-SA许可）为图书推荐系统或阅读分析工具提供了可复用语料，体现了数据开放对个人知识管理的价值。",
+        "作者多年阅读量波动（42至85本）说明阅读习惯受年份和外部条件影响，追求稳定数量不如建立可持续的阅读规则（如交替阅读、性别平衡）。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1888,
+      "analysis_truncated": false
+    }
   }
 ]
