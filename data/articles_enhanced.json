@@ -111205,5 +111205,222 @@
       "analysis_input_chars": 713,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "advent of places - the bdm rooftop solar array",
+    "link": "https://computer.rip/2026-12-08-advent-8.html",
+    "content": "  <p><em>Advent of Places is a special series for the holidays, a short article each day\non a place that feels significant to me personally. For email subscribers, these\nwill be sent in batches.</em></p>\n<p>Albuquerque's inventory of vast repurposed commercial buildings extends beyond\nthe <a href=\"https://computer.rip/2026-12-02-advent-2.html\">semiconductor fabs</a> of the\nI-25 corridor. On the south side of the city, near the Sunport, there's a large\nstretch of office buildings and business parks that formed around the Air Force\nBase. The home of numerous defense contractors and aerospace companies, both\nsmall and large, these buildings have had good years and bad years according to\nthe ebb and flow of defense spending. Now that defense contracting has been\nlargely monopolized in Texas and Northern Virginia, it's mostly bad years. Some\nof the largest of these buildings are living out their senescence as charter\nhigh schools.</p>\n<p>Off of Randolph Road, which takes University Boulevard on its strange eastward\njog to join Yale between the off-airport parking lots (Burqueños are loving all\nthis local geography), a wide parkway called Randolph Court terminates at a\nroundabout entrance to a vast, empty parking lot. A picnic shelter type of\nstructure, I suspect once the designated smoking area, decays in the middle of\nthe traffic circle. The once manicured landscaping gets shabbier as you approach\nthe parking lot, until it gives way to dumped trash.</p>\n<p>The 320,000 square foot building at the other side of this parking lot, richly\nappointed in the style of the late '80s, was once a major campus for Braddock\nDunn &amp; McDonald, the kind of two-to-three-last-names company that did a wide\nvariety of technical work for the federal government until it eventually became\npart of Northrup Grumman. BDM did quite a bit of consulting work at White Sands\nMissile Range and Kirtland Air Force Base, leading to hit publications like the\n&quot;EMP Electronic Analysis Handbook,&quot; so while Albuquerque was never their\nheadquarters it was home to a large contingent of the company.</p>\n<p>The 1970s energy crisis made alternative energy a focus for the Department of\nEnergy, and Sandia National Laboratories became the center of expertise. It\nstill serves this role to some extent today, with facilities like the\nPhotovoltaic Systems Evaluation Laboratory and National Solar Test Facility, but\ncontemporary politics mean that these operations are very much on the decline.\nBack in the '70s and '80s, though, there was a high level of optimism around\nsolar power. The thing that was missing was photovoltaic technology.</p>\n<p>It was pretty much assumed, into the 1990s, that large-scale solar power systems\nwould be &quot;concentrated thermal.&quot; In other words, they would use some arrangement\nof mirrors to concentrate sunlight onto a vessel where it heated a working\nfluid. The most famous examples are &quot;power tower&quot; designs, like the Ivanpah\nplant, and Sandia continues to operate a small power tower system for R&amp;D\npurposes. By the '80s, though, industry had turned more towards linear designs\nin which long, trough-shaped mirrors concentrated light onto a long pipe mounted\nat their focal point. Such systems are now quite rare, but you've probably seen\none before: specifically the pioneering Solar Electric Generating Station (SEGS)\nIII/IV, featured in a memorable scene of the film <em>Gattaca.</em></p>\n<p>Albuquerque was, for a time, replete with experimental linear concentrating\nsolar systems, most of them sponsored by or at least evaluated by Sandia. I am\nignoring, for the moment, &quot;the Solar Building&quot;—a specific small office building\nhere known as the world's first commercial building to employ an active solar\nsystem. It is notable for its age, but there is so much solar history here.</p>\n<p>I infer from their frequent appearance in distribution lists on reports that BDM\nwas involved in Sandia's solar research, I think specifically doing computer\nmodeling. They were a frequent party, for example, to performance evaluations of\nlinear collectors on Sandia's &quot;AZTRAK&quot; two-axis tracking platform. The trough\nmirrors evaluated with that tracker's data collection system include the ones\nused at the SEGS plants, and in general pretty much all of the linear solar\ncollectors used anywhere for a solid twenty years.</p>\n<p>So, when, in 1980, BDM decided to build a new Albuquerque office building, they\nset up a partnership. Among the building's many high-efficiency features (the\nsubject of various conference presentations by BDM and clearly a point of\npride), there would be something novel on the roof: an active solar power\nsystem. Starting in the late '70s, the Department of Energy had made funding\navailable for &quot;initial system evaluation experiments&quot; on commercial solar power\nsystems. Basically, if you agreed to extensive data collection and collaboration\nwith researchers, DoE would cover some of the cost of the system. The main\nobjective of this program was to figure out if solar power was actually\ncommercially viable, and around 1980 they were extending that work to the new\nfrontier of &quot;intermediate load-center&quot; systems. These were systems smaller than\nlarge utility-scale plants (generally the only thing thought to be feasible in\nthe '70s due to the high cost of concentrating systems) but bigger than\nresidential, like, say, an office building.</p>\n<p>Of the ISEE participants of 1980, three were in New Mexico, although the one at\nOrlando SeaWorld to power the new shark exhibit may outclass them for coolness.\nReflecting the turbulent solar technology times, some of these systems were\nconcentrating and some were photovoltaic, and whether tracking was performed on\none or two axes was inconsistent. This diversity underscores the value of the\nprogram: there were many known tradeoffs between different types of solar\ninstallations, but not much experience with how much those tradeoffs mattered in\nreal installations and in the long term.</p>\n<p>BDM's solar installation was a bit chaotic. It seems they had originally planned\nto install a photovoltaic system (what was often called &quot;flat plate&quot; at the\ntime), but the high cost of the early PV cells tanked the budget. Instead, they\nwent with a compromise: part of the installation would use linear concentrators\nto produce hot water for building heating, and part of the installation would\nuse those same linear mirrors for &quot;photovoltaic receivers.&quot; This is sort of a\ndead branch on the evolutionary tree of solar energy, but it addressed the\nlimitations of 1980 PV technology, namely very low thermal efficiency. Linear\ncollectors concentrated light onto a narrow strip of PV cells, with optics that\nsplit the light apart into different wavelengths that were directed to cells\ntuned for peak efficiency at those individual wavelengths. The whole thing was\nactively cooled by pumping propylene glycol through continuous heat exchangers\non the back of the receivers, mitigating the loss of efficiency that came as the\ncells heated up.</p>\n<p>BDM purchased a parabolic trough, linear collector system from a now defunct\ncompany called Solar Kinetics. Specifically, they used 54 Solar Kinetics T-700s,\na &quot;modular trough&quot; system of aluminized acrylic mirrors on an extruded aluminum\nparabolic frame that was 6.1m long and 2.13m across at the open side. This\nsystem was of particular interest to DoE because it was flexible as to working\nfluid (e.g. water, glycol, oil, etc) and produced an output temperature that was\nin an appropriate range for both industrial process uses (e.g. heating vats of\nthings) and electrical generation. The former was important, since the\nconversion efficiency to electricity was low, so direct use of the solar heat\nwould provide much better economics. </p>\n<p>At the BDM building, several other plans added to the complexity: the electrical\ngeneration system would be interconnected with PNM, the utility, for net\nexport on weekends and holidays. This was a new enough idea that BDM designed a\nbespoke control system for the grid-interactive inverter, with extensive\nengineering involvement by PNM. In those days, the report on the project even\nhad to justify the rooftop location: it would provide some protection from\nvandalism, and avoid a hazard to the public from the hot collectors. Besides,\nthe sunlight striking a building's roof can make up a large portion of air\nconditioning load, and the solar collectors would effectively shade the\nbuilding.</p>\n<p>One of the reasons I am so fascinated by these early solar systems is that they\nnever worked out. It really was the dawn of the technology, solar collectors\nwere far more complex and less efficient than modern designs, and no one had\nmeaningful operating experience.  The thermal situation was complicated enough\nthat the solar collectors, although designed for heating the building, still\nrequired evaporative cooling towers to stay within safe temperatures during the\nsummer.</p>\n<p>BDM's installation ran into all of the typical problems of early-era solar, but\nbecause of the close relationship to Sandia and DoE sponsorship these problems\nare unusually well documented in lengthy technical reports. The roof could not\nactually support the weight of the collectors without deforming, requiring an\nexternal structural frame to be built over the original roof. Wind loadings were\nhigher than expected, even in the &quot;safe stow&quot; position with minimal cross\nsection to the wind. A typical late-summer Albuquerque storm almost immediately\ndamaged one of the rows of collectors to the extent that it required\nreplacement. The installation took longer than expected, and thus cost a lot\nmore, because of the complexity of the wiring and plumbing. The cooling towers\nconsumed more electricity and water than expected, cutting into efficiency and\neconomics. The grid-tie inverter was never very reliable, and made the engineers\nat PNM so nervous that it was only ever enabled for short test periods under\nclose supervision. </p>\n<p>It's easy to see the BDM solar project as a failure, but it was the kind of\nfailure that is required for eventual success. You can't fault them for trying,\nand especially for evaluating the results so thoroughly. Besides, I love these\nlinear concentrating systems because they look so interesting compared to modern\nPV. Paradoxically, they seem so much higher-tech.</p>\n<p>And that's the great thing about BDM's ill-fated solar installation: it's still\nthere. I get the impression that the electrical system fell out of use fairly\nquickly because of its low efficiency, and I highly doubt that the building\nheating function survived the next HVAC retrofit. In aerial photos, the\ncollectors appear in their face down safe-stow position back to at least 2002,\nbefore which the images are too poor to tell.</p>\n<p>Well, all things end. BDM is long gone from Albuquerque, and the building with\nthe solar collectors is now home to a residential treatment facility and a\nhospital chain's data center. I hope that passersby, on their way to Mesa del\nSol or maybe the Sunport rental car center, look up. Before solar power worked\nwell, it looked cool. Now it just works, and it's boring. Imagine how the BDM\nrooftop must have looked on a cold winter morning in 1980, as the aluminized\ncollectors pivoted up towards the sun, bristling with wires and hoses.\nBeautiful, dramatic, futuristic, like a scene in a science fiction movie.</p>\n  ",
+    "description": "Advent of Places is a special series for the holidays, a short article each day on a place that feels significant to me personally. For email subscribers, these will be sent in batches. Albuquerque's inventory of vast repurposed commercial buildings extends beyond the semiconductor fabs of the I-25 corridor. On the south side of the city, near the Sunport, there's a large stretch of office buildings and business parks that formed around the Air Force Base. The home of numerous defense contractor",
+    "is_fulltext": true,
+    "source": "computers are bad",
+    "pub_date": "08 Dec 2026 00:00:00 UT",
+    "fetched_at": "2026-12-09T10:24:08.804753",
+    "url_hash": "12b6ec0c021f121916098588310c4bdf",
+    "ai_enhanced": {
+      "tags": [
+        "硬件",
+        "技术趋势"
+      ],
+      "summary": "文章通过BDM公司屋顶太阳能阵列的案例，回顾了1980年代 Albuquerque 地区太阳能技术从集中式光热向光伏过渡的混乱探索期，以及DOE资助的ISEE项目如何推动商业可行性验证。",
+      "key_points": [
+        "BDM在1980年新建办公楼时采用混合系统：线性聚光器既产热水又用于光伏接收器，以规避当时PV电池成本过高的问题。",
+        "DOE的ISEE项目为商业太阳能系统提供部分资金，条件是广泛数据收集与合作研究，旨在评估商业可行性。",
+        "年ISEE参与者中技术路线多样（聚光/光伏、单轴/双轴跟踪），反映了当时太阳能技术 tradeoff 缺乏实际安装经验。"
+      ],
+      "analysis": [
+        "该案例展示了技术过渡期常见的‘混合方案’策略：在成本与效率约束下，用工程折中（如分光光伏+液冷）探索可行路径，对理解早期清洁技术商业化有参考价值。",
+        "DOE的ISEE模式（资金换数据）是一种有效的公私合作机制，能加速技术验证并降低企业试错成本，对当今新能源政策设计有借鉴意义。",
+        "文章也暗示了太阳能技术路线的‘死枝’现象：线性聚光光伏接收器最终未成为主流，说明技术演化中局部优化可能被整体系统成本或更简单方案淘汰。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 7000,
+      "analysis_truncated": true
+    }
+  },
+  {
+    "title": "Thought-Terminating Copes",
+    "link": "https://borretti.me/article/thought-terminating-copes",
+    "content": "<p>Towards the end of the war the Germans had all this propaganda about the miracles that would soon turn it all around: the <a href=\"https://en.wikipedia.org/wiki/Wunderwaffe\"><em>wunderwaffen</em></a>, the <a href=\"https://en.wikipedia.org/wiki/Alpine_Fortress\">Alpine redoubt</a>.\nI expect few believed the propaganda, and for those who did, it was just a talisman to keep thoughts of defeat at bay.\nA soldier might think: “when this whole thing falls apart, we’ll just retreat to the fortress in the Alps”, and half-consciously recognize that there was no such thing.</p>\n\n<p>This type of thing is very common in the AI discourse.\nI call it a <strong>thought-terminating cope</strong>: a <a href=\"https://en.wikipedia.org/wiki/Thought-terminating_clich%C3%A9\">thought-terminating cliché</a> you invoke to avoid uncomfortable thoughts about the future.</p>\n\n<p>People sometimes talk about “<a href=\"https://blog.samaltman.com/the-merge\">merging</a>” with AI.\nAnd it always irks me.\nWhat do you mean “merge”?\nDo you mean BCI, uploading?\nWhat does it mean to merge a human brain with a transformer, or with whatever comes after the transformer?\nCan you be more concrete?\n“Merge” implies a fusion of two equal or comparable things, but if the AI is smart enough to build the “merge” tech, isn’t it more like “dissolving”?\nA drop of humanity in an ocean of AI?\nIf you even think to ask these basic questions, you have already put 10x more thought into what “merging” entails than the person invoking the concept.</p>\n\n<p>Transhumanism in general is sometimes invoked as a thought-terminating cope:\ninvent AGI, use AGI to solve biology, become transhuman—done.\nThe plane drops its cargo and flies away.\nBut this is far too neat.\nIt’s like saying: we’re gonna invent nuclear bombs so we can build <a href=\"https://en.wikipedia.org/wiki/Project_Orion_(nuclear_propulsion)\">Project Orion</a>, but we won’t invent the ICBM.\nWhy not?\nWell, we just won’t!</p>\n\n<p>But clearly technology has plans of its own: you invent technology <em>T</em> intending to solve problem <em>P</em>, but from <em>T</em> we can trivially invent <em>T’</em> which transforms the world so radically that <em>P</em> becomes irrelevant.\nBy the time AI can solve transhumanism, you’re probably living in some kind of human zoo like <a href=\"https://en.wikipedia.org/wiki/The_Culture\">The Culture</a>.\nAt which point, of what use is the transhumanism?\nSo you can experience your human terrarium in ultraviolet?</p>\n\n<p>More generally, people overestimate the extent to which we can dictate to technology what its consequences are to be.\nYou often hear: “we should build AI to empower humans, not replace them”.\nBut it’s not clear that this is realizable.\nTo <a href=\"https://www.youtube.com/watch?v=YMfd3EoHfPI&amp;t=4113s\">steal a metaphor</a> from <a href=\"https://en.wikipedia.org/wiki/Stephen_Kotkin\">Stephen Kotkin</a>, it’s like saying: “I’m going to nuke this city, but I don’t want to kill anyone”.\nSo I order my generals: “nuke the city, and kill no-one”.\nThey nuke the city, and everyone dies.\nWhat’s the problem here?</p>\n\n<p>The problem is: you can’t attach arbitrary properties to a technology just because you want to.\nYou can’t make a benign nuclear explosion.\nWith nuclear weapons we can see this clearly because they affect the physical world in a very unambiguous way: you can see the fireball, you can see the buildings coming apart, obviously this is fatal.</p>\n\n<p>But the economic and political consequences of technology are harder to foresee.\nCan you build AGI that doesn’t lead to human disempowerment?\nI don’t know.\nI doubt it.\nIf you could set off an AGI nuke and measure the human disempowerment particles in the atmosphere, that would settle it.\nBut we can’t.\nThe best we can do is argue back and forth in these very abstract, contested fields like history and economics.\nSo it’s easy to persist in the belief that “AGI that empowers humans” is a realizable goal.</p>\n\n",
+    "description": "How people avoid uncomfortable thoughts about the future.",
+    "is_fulltext": true,
+    "source": "Fernando Borretti",
+    "pub_date": "Wed, 09 Dec 2026 00:00:00 +1100",
+    "fetched_at": "2026-12-09T10:23:22.665282",
+    "url_hash": "9c1c9e5522f7934b47c6ff6ff06b4e35",
+    "ai_enhanced": {
+      "tags": [
+        "AI/机器学习",
+        "技术趋势"
+      ],
+      "summary": "文章借用二战末期德军“奇迹武器”宣传的比喻，提出“终结思考的安慰剂”概念，批评AI话语中“与AI融合”“超人类主义”“赋能人类的AGI”等说法是回避未来不适感的空洞口号，并指出技术后果无法被任意指定。",
+      "key_points": [
+        "“与AI融合”等说法含义模糊，追问具体含义的人比使用该词的人思考多十倍。",
+        "超人类主义叙事假定先造AGI再解决生物学问题，但技术会衍生出使原问题无关的后果。",
+        "核武器后果直观可见，而AGI的经济政治后果难以测量，因此“赋能人类的AGI”信念容易持续。"
+      ],
+      "analysis": [
+        "该文提醒技术讨论中要警惕语义模糊的流行词，追问具体机制有助于识别空想而非可执行方案。",
+        "“不能给技术任意附加属性”的观点对AI治理有实践意义：目标声明需配套可验证的后果分析，而非仅靠意愿。",
+        "由于AGI的社会影响难以像核爆那样直接观测，作者暗示相关辩论易陷入抽象拉锯，读者应审慎对待确定性断言。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 3344,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Announcing Helmet v9",
+    "link": "https://evanhahn.com/helmet-9/",
+    "content": "<p>I&rsquo;m pleased to announce the next major version of <a href=\"https://helmet.js.org/\">Helmet.js</a>, my module that sets security-related HTTP headers.</p>\n<p>This major version brings a few breaking changes that I don&rsquo;t expect to cause issues for most people. I dropped unsupported Node.js versions and tightened some invalid/unusual inputs. You can see <a href=\"https://github.com/helmetjs/helmet/blob/53ad221cd2c9e888b44ce5bc550c3b208fa02bed/CHANGELOG.md#900---2026-12-08\">the full changelog here</a>.</p>\n<p>Helmet is designed to be low-maintenance, so I tried to make minimal breaking changes. For example, I&rsquo;ve maintained a number of <a href=\"https://github.com/helmetjs/helmet/blob/53ad221cd2c9e888b44ce5bc550c3b208fa02bed/index.ts#L432-L441\">legacy aliases</a> for years. I&rsquo;d love to remove these, but that could be slightly disruptive to people who don&rsquo;t want to update their code, so I keep them around. A little extra work for me saves a <em>lot</em> of extra work for downstream users!</p>\n<p>I looked at <a href=\"https://npm-stat.com/charts.html?package=helmet&amp;from=2026-01-01&amp;to=2026-12-31\">this year&rsquo;s download numbers</a> and was surprised to see that Helmet has exceeded 600 million downloads. This is almost 3× as much as last year! It&rsquo;s a small utility that <a href=\"https://helmet.js.org/faq/you-might-not-need-helmet/\">you might not even need</a>, but I&rsquo;m honored that so many people have tried it.</p>\n",
+    "description": "I&rsquo;m pleased to announce the next major version of Helmet.js, my module that sets security-related HTTP headers. This major version brings a few breaking changes that I don&rsquo;t expect to cause issues for most people. I dropped unsupported Node.js versions and tightened some invalid/unusual inputs. You can see the full changelog here. Helmet is designed to be low-maintenance, so I tried to make minimal breaking changes. For example, I&rsquo;ve maintained a number of legacy aliases for ye",
+    "is_fulltext": true,
+    "source": "Evan Hahn (dot com)",
+    "pub_date": "Tue, 08 Dec 2026 00:00:00 -0600",
+    "fetched_at": "2026-12-09T10:23:12.901231",
+    "url_hash": "8cfda5a2b88bfcee88f90da500c8e581",
+    "ai_enhanced": {
+      "tags": [
+        "网络安全",
+        "开源项目"
+      ],
+      "summary": "Helmet.js 发布 v9 大版本，仅做少量破坏性变更（放弃不支持的 Node.js 版本、收紧异常输入），并宣布年下载量突破 6 亿次。",
+      "key_points": [
+        "v9 的破坏性变更刻意保持最小，作者预计多数用户不会受影响。",
+        "作者长期保留旧版别名以降低下游用户的升级负担。",
+        "Helmet 年下载量超 6 亿，约为去年的三倍。"
+      ],
+      "analysis": [
+        "对维护者而言，这是'低维护成本'策略的示范：克制地做破坏性变更能显著降低生态升级摩擦。",
+        "下载量激增说明安全头设置这类基础防护正被更广泛地默认集成，但作者也提醒它并非所有场景都必需。",
+        "实践上，升级前仍应核对被移除的 Node.js 版本支持范围与输入校验变化，避免边缘用法受影响。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 960,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Why did Steve Ballmer’s parody Windows 1.0 advertisement say “except in Nebraska” at the end?",
+    "link": "https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/",
+    "content": "<p>At the end of the <a title=\"But that's not all: The story of that cheesy Steve Ballmer Windows video\" href=\"https://devblogs.microsoft.com/oldnewthing/20100112-01/?p=15303\"> fake &#8220;Crazy Eddie&#8221;-style advertisement for Windows 1.0</a>, Steve Ballmer dramatically adds &#8220;except in Nebraska.&#8221; What&#8217;s that all about?</p>\n<p>This is another reference to late-night commercials, which at the time often contained such a disclaimer.</p>\n<p>But why Nebraska?</p>\n<p>There is <a href=\"https://tvtropes.org/pmwiki/pmwiki.php/Analysis/OfferVoidInNebraska\"> a detailed explanation on tvtropes.org</a>.¹</p>\n<p>The short version is that at the time of the Windows 1.0 fake advertisement, the cost of a toll-free² telephone call increased with distance, creating an incentive for companies to situate their call centers in the middle of the country. Furthermore, there was a lot of telephone capacity in Omaha, Nebraska due to it being the home of Strategic Air Command, who had demanded the capacity be available in the event of nuclear war. During times of peace, this capacity went unused, making Omaha, Nebraska a natural place to set up your call center: Tons of telephone capacity, central location.</p>\n<p>There was a catch: For a variety of regulatory and technical reasons, toll-free numbers could not be used for calls within the same state.³</p>\n<p>This meant that a company that wanted to advertise nationally had a problem, since they couldn&#8217;t have one toll-free number that worked everywhere.</p>\n<p>Some companies set up two phone numbers, one for most of the country, and one for in-state callers. I remember seeing advertisements that said something like, &#8220;Call 212-xxx-yyyy in New York, or 800-zzz-wwww from out of state.&#8221;⁴</p>\n<p>But it was common for companies simply not to bother setting up a local number in Nebraska, figuring that it was not worth the effort for a very small market.⁵ That&#8217;s why commercials often ended with &#8220;Call 800-xxx-yyyy, except in Nebraska.&#8221;</p>\n<p>Nowadays, with most United States telephone plans including free long distance calls nationwide, the cost savings is no longer as important. However, companies still use them because it&#8217;s easier to get a custom number, and customers perceive companies with toll-free numbers to be more legitimate. (It does, however, frustrate international customers, because toll-free numbers usually do not accept international calls.)</p>\n<p>¹ A detailed explanation is totally on-brand for tvtropes.org.</p>\n<p>² In the United States, the cost of a telephone call is normally borne by the caller. The term &#8220;toll-free&#8221; refers to a telephone call that is paid for by the recipient rather than the caller. The terminology is from the point of view of the caller: There is no charge (toll) for the caller.</p>\n<p>³ This limitation was removed in 1993.</p>\n<p>⁴ There was nothing wrong with calling the 212 number from out of state if you wanted, but it would cost you long distance charges, so this was unlikely in practice.</p>\n<p>⁵ Another reason for not selling in Nebraska was to avoid the hassle of collecting sales tax. At the time, companies were required to collect sales tax only if the purchaser was in a state where the company had a physical presence. (This changed in 2018 after the Supreme Court case <a href=\"https://en.wikipedia.org/wiki/South_Dakota_v._Wayfair%2C_Inc.\"> South Dakota v. Wayfair, Inc.</a>.) If you set up your business in Nebraska and refuse to do business with Nebraska customers, then you could use a single toll free number, and you didn&#8217;t have to collect sales tax.</p>\n<p>The post <a href=\"https://devblogs.microsoft.com/oldnewthing/20261208-00/?p=112938/\">Why did Steve Ballmer&#8217;s parody Windows 1.0 advertisement say &#8220;except in Nebraska&#8221; at the end?</a> appeared first on <a href=\"https://devblogs.microsoft.com/oldnewthing\">The Old New Thing</a>.</p>\n",
+    "description": "An obsolete cultural reference. The post Why did Steve Ballmer&#8217;s parody Windows 1.0 advertisement say &#8220;except in Nebraska&#8221; at the end? appeared first on The Old New Thing.",
+    "is_fulltext": true,
+    "source": "The Old New Thing",
+    "pub_date": "Tue, 08 Dec 2026 15:00:00 +0000",
+    "fetched_at": "2026-12-09T10:23:05.725050",
+    "url_hash": "c6b8dd91e4a774be2a76162c469fcc15",
+    "ai_enhanced": {
+      "tags": [
+        "其他",
+        "产品设计"
+      ],
+      "summary": "文章解释了Steve Ballmer恶搞Windows 1.0广告结尾“except in Nebraska”的由来：当时免费电话因监管限制不能跨州同号，且内布拉斯加州常被企业忽略设置本地号码，因此广告常注明该州除外。",
+      "key_points": [
+        "当时免费电话费用随距离增加，企业倾向将呼叫中心设在中部以降低成本。",
+        "奥马哈因战略空军司令部拥有大量闲置电话容量，成为呼叫中心理想选址。",
+        "监管规定免费号码不能用于同州通话，企业需另设本地号码但常忽略内布拉斯加。"
+      ],
+      "analysis": [
+        "这一细节反映了早期电信监管与成本结构如何直接影响全国性广告的措辞和商业策略。",
+        "企业忽略内布拉斯加还涉及避免代收销售税的考量，说明税务规则会重塑市场覆盖决策。",
+        "如今免费长途普及后该做法式微，但免费号码仍因易记和可信度被沿用，提示技术变迁中用户认知惯性很重要。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 3323,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "★ Britches Resizing",
+    "link": "https://daringfireball.net/2026/12/britches_resizing",
+    "content": "\n<p>Mark Gurman, in his Power On column at Bloomberg this weekend, <a href=\"https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM\">calls on Apple to completely replace iOS with some sort of AI OS</a> (gift link):</p>\n\n<blockquote>\n  <p>Apple had a successful operating system franchise in Mac OS X,\nwith an interface and features tailored to an era of\npoint-and-click computing on internet-connected desktops and\nlaptops. It took that software and reinvented it for what it\nenvisioned as a new era of computing built around apps and the\nmobile web.</p>\n\n<p>We’ve been living in the world of what is now known as iOS for two\ndecades. But we’re now at another inflection point, entering a\ntime that increasingly trades browsing and apps for proactive\ninformation, artificial intelligence and AI agents. Yet, unlike in\n2007 when Apple reinvented its software for mobile computing,\nthere appears to be little momentum within the company to\nrearchitect iOS for this new age.</p>\n\n<p>Instead, for the past few years, Apple has been layering AI\ntechnology and Siri assistant capabilities within its existing\napp-based operating system and interface, rather than\nfundamentally rethinking its software for a new computing\nparadigm.</p>\n</blockquote>\n\n<p>Gurman speaks of “Mac OS X” like it was put out to pasture starting in 2007 and is now a historical artifact, like the iPod. But here we are in 2026 and there are more Mac users than ever, Apple is <a href=\"https://sixcolors.com/post/2026/11/apples-fiscal-2026-in-charts/\">selling more Macs than ever</a>, and, on the whole, the Macintosh is <a href=\"https://daringfireball.net/2026/11/touch_and_glow\">better and more essential than ever</a>. I think iOS has a very similar future ahead of it today that MacOS had 20 years ago when Apple was on the cusp of announcing the first iPhone. The idea that Apple should throw it out and start over is one of the dumbest things I’ve ever heard, and yet I’ve been asked half a dozen times this week what I thought of Gurman’s column. Some dumb ideas sound good to a mind with the attention span of a single quarter in a coin-op arcade game. <em>Hurry, do something — anything — so long as it alleviates this boredom I have with what is familiar.</em></p>\n\n<p>Then, 22 paragraphs and 1,600 words later (it’s a long column), he writes:</p>\n\n<blockquote>\n  <p>The danger for Apple is that OpenAI, Google, Meta and Anthropic\nPBC are increasingly building what amount to operating systems of\ntheir own on top of Apple’s existing platforms.</p>\n</blockquote>\n\n<p>So it’s a dire company-threatening crisis that Apple is “layering AI technology and Siri assistant capabilities within its existing app-based operating system and interface”, because OpenAI, Google, Meta, and Anthropic are ... <em>checks notes</em> ... layering AI technology and assistant capabilities atop Apple’s existing app-based OS and interface? This is not a coherent argument. It’s a fantasy. (From the same guy who, <a href=\"https://www.bloomberg.com/news/newsletters/2025-06-22/will-apple-buy-an-ai-company-apple-takes-a-close-look-at-acquiring-perplexity-mc7m98q9\">just 18 months ago</a>, was making that case that Apple should spend $15–20 billion to buy Perplexity. <a href=\"https://daringfireball.net/linked/2026/06/05/checking-in-on-perplexity\">The Perplexity bulls have gone oddly quiet</a>.)</p>\n\n<p><a href=\"https://x.com/samhenrigold/status/2130110642027913550\">Sam Henri Gold, on X</a>:</p>\n\n<blockquote>\n  <p>I often rag on Gurman, but I’d like to congratulate him on\nidentifying an architectural deficiency he cannot articulate,\nprescribing a rewrite he cannot describe, and diagnosing the\ninstitutional resistance to a solution he has yet to conceive.\nReally impressive showing!</p>\n</blockquote>\n\n<p>I could stop here, but there’s more. The “institutional resistance” to which Gold alludes is Craig Federighi, regarding whom Gurman writes:</p>\n\n<blockquote>\n  <p>People within Apple point to one of Federighi’s greatest strengths\nas also being one of his biggest weaknesses as a leader: He’s an\nexceptionally good debater. He’s so effective at defending his\npositions and poking holes in alternative approaches that people\nwithin the organization sometimes decide it isn’t worth the effort\nto continue challenging him. As a result, he doesn’t always get\nthe signals from within his organization that could push him in an\nentirely new direction.</p>\n\n<p>Federighi is so entrenched within Apple at this point that it’s\ndifficult to envision the company replacing him, especially\nbecause the succession pipeline under him isn’t nearly as strong\nas it is in other divisions. The larger issue also goes well\nbeyond Federighi. He represents a larger privacy and security\nestablishment within Apple, as well as a generation of executives\nwho have spent decades at the company, accumulated hundreds of\nmillions of dollars in wealth and have little incentive to shake\nup what they’ve spent their careers building.</p>\n</blockquote>\n\n<p>Kyle Macomber, co-creator of SwiftUI at Apple, and currently co-founder/CEO at <a href=\"https://bitrig.com/\">Bitrig</a>, <a href=\"https://x.com/kylemacomber/status/2129961060916773053\">on X</a>:</p>\n\n<blockquote>\n  <p>It’s absurd to frame this as a tragic flaw. In my experience,\nCraig was fantastic at articulating the principles behind his\npositions and in doing so he empowered us to change his mind and\npropose alternate directions.</p>\n\n<p>This article has it backwards. The leader to be wary of is the one\nwho can’t explain or defend their position, but clings to it\nregardless.</p>\n\n<p>If the people behind these ideas to upend Apple’s platform\nstrategy can’t convince people on the merits, they don’t\nhave it yet.</p>\n</blockquote>\n\n<p>Can’t say it better than that.</p>\n\n    ",
+    "description": "So it’s a dire company-threatening crisis that Apple is “layering AI technology and Siri assistant capabilities within its existing app-based operating system and interface”, because OpenAI, Google, Meta, and Anthropic are ... *checks notes* ... layering AI technology and assistant capabilities atop Apple’s existing app-based OS and interface?",
+    "is_fulltext": true,
+    "source": "Daring Fireball",
+    "pub_date": "2026-12-09T02:31:54Z",
+    "fetched_at": "2026-12-09T10:22:53.667186",
+    "url_hash": "efdcfdcf47038c791f80c5a0ef909ebf",
+    "ai_enhanced": {
+      "tags": [
+        "技术趋势",
+        "产品设计"
+      ],
+      "summary": "文章反驳了Gurman呼吁苹果用AI OS彻底替换iOS的观点，认为iOS应像MacOS一样持续演进而非推倒重来，并批评其对Federighi“制度阻力”的指控站不住脚。",
+      "key_points": [
+        "Gurman主张苹果应重写iOS为AI OS，而非在现有系统上叠加AI与Siri能力。",
+        "作者指出Mac并未被抛弃，2026年Mac用户与销量创新高，iOS可走类似演进路径。",
+        "Gurman称OpenAI等公司在苹果平台之上构建OS是威胁，但其论据自相矛盾。"
+      ],
+      "analysis": [
+        "该争论重要在于它触及平台战略的核心分歧：渐进式集成AI与彻底重构系统架构，前者风险可控且保留生态连续性。",
+        "作者对Gurman论证逻辑的拆解提醒读者，技术评论中的“危机叙事”常缺乏自洽证据，需警惕以紧迫感替代论证。",
+        "对Federighi的批评被前苹果工程师反驳，说明外部评论者容易误读组织决策机制，实践建议是评估平台变革时应重视内部技术论证质量而非仅看声量。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 4897,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "content": "<p><strong>Microsoft</strong> today released updates to plug more than 1,300 security holes in <strong>Windows</strong> and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in <strong>Outlook Web Access</strong> to read or send email from vulnerable <strong>Exchange Server</strong> mailboxes.</p>\n<div id=\"attachment_74767\" style=\"width: 760px\" class=\"wp-caption aligncenter\"><img fetchpriority=\"high\" decoding=\"async\" aria-describedby=\"caption-attachment-74767\" class=\" wp-image-74767\" src=\"https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png\" alt=\"\" width=\"750\" height=\"557\" /><p id=\"caption-attachment-74767\" class=\"wp-caption-text\">Shutterstock.com: @awstoys.</p></div>\n<p>The closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, including 105 Microsoft rated &#8220;critical,&#8221; meaning attackers can exploit them to seize remote control over a vulnerable system with little or no help from users.</p>\n<p>Microsoft disclosed on Sunday, December 6 that attackers are exploiting a cross-site scripting bug in Outlook Web Access (<a href=\"https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-145693\" target=\"_blank\" rel=\"noopener\">CVE-2026-145693</a>). <strong>Adam Barnett</strong> at <strong>Rapid7</strong> said an attacker could exploit the flaw by sending an email with a malicious script to an Exchange Server, hoping that a user will then view the email using Outlook on the Web (OWA). Once the malicious email is viewed, the attacker can read or send mail as the victim.<span id=\"more-74762\"></span></p>\n<p><strong>Chris Goettl</strong>, vice president of product management at <strong>Ivanti</strong>, said Microsoft has re-enabled the temporary mitigation it used for a previous Exchange zero-day in July (<a href=\"https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-42897\" target=\"_blank\" rel=\"noopener\">CVE-2026-42897</a>) and has given no date for a permanent fix. He noted that Microsoft&#8217;s mitigation has known side effects: printing calendars from Outlook Web Access stops working, inline images may not display, published calendars may return an HTTP 500 error, and the OWACalendar.Proxy health check may show as unhealthy.</p>\n<p>&#8220;The catch [is] admins were told to remove that mitigation after July’s update, and a mitigation that was blocked won’t come back on its own,&#8221; Goettl said. &#8220;The first job is checking each server’s mitigation status. Exchange Server 2016 and 2019 won’t get a fix at all, and Microsoft’s advice is to consider them permanently vulnerable.&#8221;</p>\n<p>Another catch this month is <a href=\"https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2026-139934\" target=\"_blank\" rel=\"noopener\">CVE-2026-139934</a>, an <strong>Azure API Management</strong> vulnerability that earned a 9.8 CVSS (severity) scale and was being actively exploited. Microsoft has issued a fix for the flaw, but attackers have used it to steal API credentials, and those will require rotating for affected organizations.</p>\n<p>Microsoft credits advancements in artificial intelligence for a recent spate of massive Patch Tuesdays, with what used to be a yearly record becoming the average monthly patch count.</p>\n<p>&#8220;If the rate of the last few months of this year continues (~1,269 CVEs per month), 2027 is likely to see anywhere between 12,000 to 15,000 CVEs patched,&#8221; wrote <strong>Satnam Narang</strong>, senior staff researcher engineer at <strong>Tenable,</strong> noting that the total number of known exploited vulnerabilities is comparatively low. &#8220;While we are certainly floored by the sheer number of CVEs patched each month, the actual number of CVEs that impact most organizations remains smaller by comparison.&#8221;</p>\n<p>The <strong>SANS Internet Storm Center</strong> calls attention to <a href=\"https://isc.sans.edu/vuln.html?cve=2026-145705\" target=\"_blank\" rel=\"noopener\">CVE-2026-145705</a>, a patch for the so-called &#8220;<strong>iisbleed</strong>&#8221; vulnerability that makes it simple to obtain secrets like web.config from Microsoft IIS servers. For anyone interested, SANS has <a href=\"https://isc.sans.edu/forums/diary/Microsoft%20Patch%20Tuesday%3A%20December%202026/33588/\" target=\"_blank\" rel=\"noopener\">a clickable list</a> of all Microsoft updates released today, indexed by severity.</p>\n<p>As always, please don&#8217;t neglect to back up your system and or data (ideally, <em>before</em> installing 1,300+ patches), and please leave a note in the comments about any difficulties applying updates from December&#8217;s Patch Tuesday.</p>\n",
+    "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+    "is_fulltext": true,
+    "source": "Krebs on Security",
+    "pub_date": "Wed, 09 Dec 2026 00:42:14 +0000",
+    "fetched_at": "2026-12-09T10:22:53.243615",
+    "url_hash": "6f0e5ada03871113235ccb511f208702",
+    "ai_enhanced": {
+      "tags": [
+        "网络安全",
+        "技术趋势"
+      ],
+      "summary": "微软12月补丁日修复逾1300个漏洞，同时警告Exchange Server的OWA存在正被利用的零日漏洞，且部分旧版本将永久无修复。",
+      "key_points": [
+        "本次补丁日修复至少1326个漏洞，其中105个为 critical 级，规模为史上第二。",
+        "CVE-2026-145693 是OWA跨站脚本零日，攻击者可通过恶意邮件读取或发送受害者邮件。",
+        "Exchange 2016/2019 不会获得永久修复，微软建议视为永久脆弱；Azure API管理漏洞已被利用窃取凭据。"
+      ],
+      "analysis": [
+        "Exchange零日无永久修复且缓解措施有副作用，管理员需先核查各服务器缓解状态，并规划旧版本迁移。",
+        "AI辅助发现漏洞使月度补丁量常态化破千，但实际影响多数组织的漏洞数相对较少，应优先修复已知被利用项。",
+        "Azure API Management凭据泄露后必须轮换，提示云服务漏洞的响应不仅是打补丁，还包括凭据生命周期管理。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 3397,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "datasette 1.0a48",
+    "link": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "content": "\n    \n        <p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p>\n        <p>Another substantial feature release for the Datasette alpha series:</p>\n<ul>\n<li>A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo <a href=\"https://github.com/simonw/datasette/pull/3174\">in the PR</a>.</li>\n<li>A much improved UI for creating restricted API tokens. I <a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo&amp;t=157s\">demonstrated that one</a> in yesterday's advent calendar video.</li>\n<li>Users with the <code>trust-query</code> permission can now created <a href=\"https://docs.datasette.io/en/latest/sql_queries.html#trusted-stored-queries\">trusted stored queries</a> through the web UI. Previously these could only be created in a static configuration file. Trusted queries are queries that anyone can execute even if they don't have permission to interact with the underlying tables.</li>\n<li>Users can now drag and drop one or more CSV/TSV/JSON files directly onto the database page to kick off a data import, or drop a single file onto a table in order to insert more data. <a href=\"https://github.com/simonw/datasette/pull/3184\">Video in PR</a>.</li>\n<li>You can now configure Datasette to <a href=\"https://docs.datasette.io/en/latest/configuration.html#configuration-reference-cors\">allow CORS requests</a> from a specific list of domains.</li>\n</ul>\n    \n    \n        <p>Tags: <a href=\"https://simonwillison.net/tags/cors\">cors</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/annotated-release-notes\">annotated-release-notes</a></p>\n    \n\n",
+    "description": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo in the PR. A much improved UI for creating restricted API tokens. I demonstrated that one in yesterday's advent calendar video. Users with the trust-query permission can now created trusted stored queries through the web UI. Previously these could only be created in a static confi",
+    "is_fulltext": true,
+    "source": "Simon Willison's Weblog",
+    "pub_date": "2026-12-09T05:52:48+00:00",
+    "fetched_at": "2026-12-09T10:22:51.918126",
+    "url_hash": "615f32aeb2c0f55ff27d8bf4d0be7150",
+    "ai_enhanced": {
+      "tags": [
+        "数据库",
+        "开源项目"
+      ],
+      "summary": "Datasette 1.0a48 发布，新增带自动补全的表格筛选表单、受限 API 令牌 UI、可信存储查询、拖拽导入数据及 CORS 域名白名单配置。",
+      "key_points": [
+        "表格筛选表单支持外键和常见值自动补全搜索",
+        "可信存储查询可通过 Web UI 创建，无需静态配置文件",
+        "支持拖拽 CSV/TSV/JSON 文件到数据库页或表触发导入"
+      ],
+      "analysis": [
+        "筛选自动补全降低复杂外键查询门槛，提升数据探索效率",
+        "可信查询 UI 化让权限管理更灵活，但需注意信任边界控制",
+        "拖拽导入和 CORS 白名单增强易用性与集成能力，适合快速数据协作场景"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1005,
+      "analysis_truncated": false
+    }
   }
 ]
