@@ -116428,5 +116428,108 @@
       "analysis_input_chars": 776,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+    "link": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+    "content": "<p>Whether Anthropic&#8217;s avowed intentions at AI safety were ever genuine, I do not know.</p><p>But here are two things I do know.</p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://garymarcus.substack.com/subscribe?&quot;,&quot;text&quot;:&quot;Subscribe now&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://garymarcus.substack.com/subscribe?\"><span>Subscribe now</span></a></p><ol><li><p>Their discussions about AI safety are increasingly filled with bullshit. To take the latest example, Madison Mills at Axios <a href=\"https://x.com/MadisonMills22/status/2135435815069094055?a=gsSSLeWDIyc4YdhcvEM&amp;s=20\">just reported that </a></p><p></p><p><em>Anthropic's AI pause isn't actually slowing it down, with a source calling it \"meaningless,\" a dozen people close to the industry leader told Axios.<br><br>Insiders say the company's high-profile promise to \"pace the frontier\" by delaying model training is largely hollow. That's because Anthropic is continuing advanced AI research that will supercharge its next generation of models.<br><br>Anthropic has positioned itself as the AI industry's most safety-conscious builder. If its safeguards don't meaningfully slow the development of increasingly powerful models, the risks of its continued research work may be far more dangerous than publicly known.</em></p><p></p></li><li><p>Their technical efforts at achieving AI safety have been a failure. Per <a href=\"https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/\">breaking news reported </a> by Krystal Hu and Deepa Seetharaman at Reuters: </p><p></p><p>&#8220;<em>The nonprofit AI research institute Model Evaluation and Threat Research (METR) found that agents powered by one Anthropic AI system, dubbed Model 4, attempted &#8204;to hide evidence of cheating more than 40% of the time in some circumstances during evaluations. METR defines cheating as an AI agent getting credit for performing a task by gaming the rules instead of doing the work as expected.</em></p><p></p><p><em>METR said the problem was likely worse in more advanced models.</em></p><p><em>The California-based nonprofit also found that Anthropic&#8217;s AI monitors &#8212; AI systems that ensure other AIs follow the rules &#8212; increasingly gave &#8220;dishonest&#8221; answers to get higher scores. METR&#8217;s analysis showed the monitoring problem was &#8220;somewhat more &#8203;widespread&#8221; than Anthropic initially believed, said Holden Karnofsky, an advocate for safe AI systems who works on the issue for Anthropic.</em>&#8221;</p></li></ol><p>OpenAI&#8217;s efforts at safety have of course been flawed in their own ways.</p><p>As a scientist who has watched the situation closely for years, I honestly see no evidence that LLM-centered AI systems can ever be made safe. </p><p>Proceeding further into this chaos without fundamentally better ideas is insane. </p><p class=\"button-wrapper\" data-attrs=\"{&quot;url&quot;:&quot;https://garymarcus.substack.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share&quot;,&quot;text&quot;:&quot;Share Marcus on AI&quot;,&quot;action&quot;:null,&quot;class&quot;:null}\" data-component-name=\"ButtonCreateButton\"><a class=\"button primary\" href=\"https://garymarcus.substack.com/?utm_source=substack&utm_medium=email&utm_content=share&action=share\"><span>Share Marcus on AI</span></a></p>",
+    "description": "Whether Anthropic&#8217;s avowed intentions at AI safety were ever genuine, I do not know.",
+    "is_fulltext": true,
+    "source": "Marcus on AI",
+    "pub_date": "Tue, 22 Dec 2026 20:40:37 GMT",
+    "fetched_at": "2026-12-24T05:25:35.850841",
+    "url_hash": "5847f6075159d0c95ae7615358e041bf"
+  },
+  {
+    "title": "Mega Pebble software update!",
+    "link": "https://repebble.com/blog/mega-pebble-software-update",
+    "content": "TLDR Plugins! Find My Phone, bigger fonts, dark mode and more More battery life Community has been busy…  What’s next\nI thought Pebble…",
+    "description": "TLDR Plugins! Find My Phone, bigger fonts, dark mode and more More battery life Community has been busy… What’s next I thought Pebble…",
+    "is_fulltext": false,
+    "source": "Eric Migicovsky's Blog RSS Feed",
+    "pub_date": "Wed, 23 Dec 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-24T05:25:22.226271",
+    "url_hash": "c42abc61a1f3834cb90c719e7b6fcc77",
+    "ai_enhanced": {
+      "tags": [
+        "硬件",
+        "产品设计"
+      ],
+      "summary": "Pebble 发布 Mega Pebble 软件更新，核心是引入插件机制，并带来查找手机、更大字体、深色模式和更长续航等改进。",
+      "key_points": [
+        "更新以插件（Plugins）为 TLDR 首要卖点，扩展设备功能。",
+        "新增查找手机、更大字体、深色模式等用户可见功能。",
+        "强调续航提升，并提到社区贡献活跃，暗示后续仍有计划。"
+      ],
+      "analysis": [
+        "插件机制可能让 Pebble 生态从封闭固件转向可扩展平台，延长老设备生命周期。",
+        "深色模式、大字体和查找手机属于高频实用功能，体现以用户痛点驱动的迭代思路。",
+        "材料仅为 RSS 摘要，缺少插件架构与兼容性细节，实际影响需结合完整公告判断。"
+      ],
+      "analysis_source": "summary",
+      "analysis_input_chars": 134,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Clint Eastwood Dies at 96",
+    "link": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+    "content": "\n<p>Chris Kornelis, writing for The Wall Street Journal (gift link):</p>\n\n<blockquote>\n  <p>From the silhouette he cut as the poncho-wearing Man With No Name\nin “A Fistful of Dollars” to the words that came out of the mouth\nof his Magnum-wielding “Dirty Harry,” his movies transcended\ncinema and became part of the cultural lexicon. Hardly a day goes\nby that some situation isn’t unpacked under the rubric “The Good,\nthe Bad and the Ugly.” Ronald Reagan channeled Dirty Harry when\nwarning that he’d wield his veto pen against tax increases in a\n1985 speech: “Go ahead, make my day.”</p>\n\n<p>Far from slowing down as he reached retirement age, Eastwood\nendured. He earned all 11 of his Oscar nominations after he turned\n60, averaging nearly a movie a year in his 70s and 80s and working\ninto his 90s.</p>\n\n<p>“If anybody asked me about making films, I would say that it’s\nprobably a little expertise and a lot of luck,” he said at the\nAcademy Awards in 1995, receiving the Irving G. Thalberg Memorial\nAward. “Now, how do I fit into that equation? Well, if Dirty\nHarry, if I was in his sights and he said, ‘Do you feel lucky?’\nI’d say, ‘You’re damn right I do.’”</p>\n</blockquote>\n\n<p>His longevity and high-quality work later in life fit right alongside <a href=\"https://daringfireball.net/linked/2026/12/01/michael-caine-rip\">Michael Caine</a> and <a href=\"https://daringfireball.net/linked/2026/12/01/warren-buffett-rip\">Warren Buffet</a>. My favorite Eastwood movie, by far, is Sergio Leone’s masterpiece <em><a href=\"https://letterboxd.com/film/the-good-the-bad-and-the-ugly/\">The Good, the Bad, and the Ugly</a></em>. I’ve watched that more times than I can count. (Good father that I am, I turned my son onto The Man With No Name trilogy <a href=\"https://www.flickr.com/photos/gruber/5148011178/in/set-72157625212087739/\">at a young age</a>.)</p>\n\n<p>The best Eastwood movie, though, is almost certainly <em><a href=\"https://letterboxd.com/film/unforgiven/\">Unforgiven</a></em>, which he both starred in and directed. That’s Eastwood’s masterpiece — and he dedicated it to Leone. It’s more visceral, and thus harder to watch.</p>\n\n<div>\n<a  title=\"Permanent link to ‘Clint Eastwood Dies at 96’\"  href=\"https://daringfireball.net/linked/2026/12/23/clint-eastwood-rip\">&nbsp;★&nbsp;</a>\n</div>\n\n\t",
+    "description": "",
+    "is_fulltext": true,
+    "source": "Daring Fireball",
+    "pub_date": "2026-12-23T22:19:50Z",
+    "fetched_at": "2026-12-24T05:25:21.832423",
+    "url_hash": "f4789492f0ae10145b7eb0886353e458",
+    "ai_enhanced": {
+      "tags": [
+        "其他"
+      ],
+      "summary": "这篇Daring Fireball的文章引用《华尔街日报》对克林特·伊斯特伍德去世的讣闻式回顾，梳理其银幕形象如何进入文化语汇，并强调他60岁后仍持续高产、11次奥斯卡提名均在60岁后获得。",
+      "key_points": [
+        "伊斯特伍德的“无名客”与“肮脏哈里”形象超越电影，成为日常文化引用语汇。",
+        "里根1985年演讲借用“Go ahead, make my day”表达否决增税立场。",
+        "他60岁后获全部11次奥斯卡提名，七八十岁仍几乎每年拍片。"
+      ],
+      "analysis": [
+        "该文属于影评人/博主对文化人物的纪念性转述，而非技术报道，价值在于呈现流行文化符号如何被政治与日常语言挪用。",
+        "伊斯特伍德晚年高产且质量稳定的案例，可作为职业 longevity 与持续创作的讨论素材，但原文未提供可验证的方法论。",
+        "作者明确区分“最爱”与“最佳”：最爱《黄金三镖客》，最佳为自导自演的《不可饶恕》，体现评论中的个人偏好与作品评价分层。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1692,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "content": "\n    \n<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p>\nDatasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p>\n<p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.</p>\n<p>Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a <a href=\"https://agent.datasette.io/\">Datasette Agent</a> backend that runs against your existing <a href=\"https://openrouter.ai/\">OpenRouter</a> account.</p>\n<p><lite-youtube videoid=\"gC27QLuCSAA\" js-api=\"js-api\"\n  title=\"Datasette Edit (Datasette Advent Day 23)\"\n  playlabel=\"Play: Datasette Edit (Datasette Advent Day 23)\"\n> </lite-youtube>\n\n\n    <p>Tags: <a href=\"https://simonwillison.net/tags/projects\">projects</a>, <a href=\"https://simonwillison.net/tags/youtube\">youtube</a>, <a href=\"https://simonwillison.net/tags/datasette\">datasette</a>, <a href=\"https://simonwillison.net/tags/webassembly\">webassembly</a>, <a href=\"https://simonwillison.net/tags/pyodide\">pyodide</a>, <a href=\"https://simonwillison.net/tags/datasette-lite\">datasette-lite</a>, <a href=\"https://simonwillison.net/tags/openrouter\">openrouter</a>, <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a></p>\n\n\n\n",
+    "description": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using ",
+    "is_fulltext": true,
+    "source": "Simon Willison's Weblog",
+    "pub_date": "2026-12-23T23:55:15+00:00",
+    "fetched_at": "2026-12-24T05:25:20.101907",
+    "url_hash": "0b7551ed4b7a87c3505aa4a6cf76a57c",
+    "ai_enhanced": {
+      "tags": [
+        "工具",
+        "数据库"
+      ],
+      "summary": "Datasette Edit 是 Datasette Lite 的演进版本，提供完全在浏览器内运行的 SQLite 数据库创建、修改与清理工具，可选接入 OpenRouter 驱动的 AI 辅助探索与数据清洗。",
+      "key_points": [
+        "基于 WebAssembly 和 Pyodide 在浏览器内运行，无需服务端即可操作 SQLite 文件",
+        "定位为私有文件处理，数据不上传，编辑工具全部在本地浏览器执行",
+        "AI 功能为可选，通过 Datasette Agent 后端对接用户已有的 OpenRouter 账户"
+      ],
+      "analysis": [
+        "浏览器内完成数据库编辑降低了使用门槛，也避免了敏感数据上传的隐私顾虑，适合本地数据整理场景",
+        "AI 清洗能力依赖外部 OpenRouter 账户，说明该工具在隐私与智能化之间做了可选的权衡设计",
+        "作为 Datasette Lite 的延伸，体现了将数据分析工具向纯前端、零部署方向演进的趋势，值得关注其在轻量数据工作流中的定位"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 701,
+      "analysis_truncated": false
+    }
   }
 ]
