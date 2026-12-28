@@ -117228,5 +117228,67 @@
       "analysis_input_chars": 344,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "Happy Holidays!",
+    "link": "https://susam.net/fc.html",
+    "content": "\n\n<p>\n  Happy holidays!  I hope you're all enjoying this quiet stretch\n  between Christmas and New Year.  The days are slowly getting\n  longer again, and I'm certainly looking forward to more daylight.\n</p>\n<p>\n  This is a feed-only post, meaning it appears only in my website's\n  <a href=\"feed.xml\">feed.xml</a>.  It is not published on any web\n  page.  This is not a new concept, though.  While not a widespread\n  practice, some websites do occasionally publish feed-only posts.\n  This idea was further popularised by Dave Rupert's\n  <a href=\"https://daverupert.com/2018/01/welcome-to-rss-club/\">RSS\n  Club</a>.  On my website, I call it Feed Club.\n</p>\n<p>\n  See also <a href=\"fc.html\">Feed Club</a> for more details.\n</p>\n\n<p>\n  <a href=\"https://susam.net/fc.html\">Read on website</a> |\n  <a href=\"https://susam.net/tag/notes.html\">#notes</a>\n</p>\n\n    ",
+    "description": "",
+    "is_fulltext": true,
+    "source": "Susam Pal",
+    "pub_date": "2026-12-27T00:00:00Z",
+    "fetched_at": "2026-12-28T05:23:35.167846",
+    "url_hash": "42716bcf85c438c42e50d9a91353083e",
+    "ai_enhanced": {
+      "tags": [
+        "Web开发",
+        "其他"
+      ],
+      "summary": "作者发布了一篇仅出现在网站 feed.xml 中、不发布在网页上的“feed-only”节日问候文章，并将这种实践称为 Feed Club。",
+      "key_points": [
+        "文章是 feed-only 帖子，只出现在 feed.xml，不发布在任何网页上。",
+        "feed-only 帖子并非新概念，虽不普遍但部分网站偶尔会使用。",
+        "Dave Rupert 的 RSS Club 推广了这一做法，作者在自己的网站称之为 Feed Club。"
+      ],
+      "analysis": [
+        "该实践展示了 RSS/Atom feed 不只是内容分发通道，也可以承载面向订阅者的专属内容。",
+        "feed-only 内容对订阅者形成轻量激励机制，但也会带来可发现性和归档方面的权衡。",
+        "若考虑采用类似做法，应明确告知读者内容仅存在于 feed 中，并注意 feed 抓取与长期保存问题。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 605,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Nobody Complains About Freedom of Speech",
+    "link": "https://idiallo.com/byte-size/free-speech-violation",
+    "content": "\n\t\t\t\t\t\n\t\t\t<p>You might feel the opposite of what the title suggests, but hear me out. Freedom of speech means the government cannot compel you to curb your speech.</p>\n<p>Government here means any entity that has a monopoly on violence over you, meaning that if it decides to punish you, there is nothing you can do. It can use its full power and authority to force you through the court system and judge you according to the laws it has written.</p>\n<p>It’s about to be 2027, four years after Twitter was renamed X. I have yet to hear someone refer to it as <strong>X</strong> in person. And in the media, they follow “X” with “formerly known as Twitter.” Needless to say, the name hasn’t caught on. Elon Musk has attempted to curb our language, but he doesn’t have the tools to compel us.</p>\n<p>So when the government calls it SI, and you see companies immediately falling in line and referring to AI as SI, that’s the government exercising its power over people. If you show up on the White House lawn and start spewing “AI,” you might find that you are under investigation for a slight violation of some obscure compliance exception.</p>\n<p>If your application says “Gulf of Mexico” and you operate in the US, the government can sanction you until you comply.</p>\n<p>If you keep “Lake Ontario” on your map, you can be compelled to comply.</p>\n<p>When companies jump on the SI bandwagon, despite the fact that SI already meant “self-improvement” in AI, it’s because the fear of sanctions is looming over their heads. That’s what an attack on free speech looks like.</p>\t\t\t\t\t\t\n\t\t\t\t",
+    "description": "You might feel the opposite of what the title suggests, but hear me out. Freedom of speech means the government cannot compel you to curb your speech. Government here means any entity that has a monopoly on violence over you, meaning that if it decides to punish you, there is nothing you can do. It can use its full power and authority to force you through the court system and judge you according to the laws it has written. It’s about to be 2027, four years after Twitter was renamed X. I have yet",
+    "is_fulltext": true,
+    "source": "Software and Tech stories from an Insider - iDiallo.com",
+    "pub_date": "Mon, 28 Dec 2026 02:55:58 GMT",
+    "fetched_at": "2026-12-28T05:23:14.618621",
+    "url_hash": "f2bcb26ad5a4aebcf1fdf5fc72cee1b1",
+    "ai_enhanced": {
+      "tags": [
+        "技术趋势",
+        "其他"
+      ],
+      "summary": "文章认为言论自由的核心在于政府能否强制你改变表达，并用X改名失败与政府推动“SI”替代“AI”的对比，说明企业顺从官方措辞是制裁威胁下的结果，而非语言自然演变。",
+      "key_points": [
+        "作者将政府定义为对个人拥有暴力垄断、能强制惩罚的实体，而非泛指任何机构。",
+        "X改名多年仍未被口语和媒体接受，说明没有强制工具的语言引导难以成功。",
+        "政府推动SI替代AI时企业迅速跟进，作者认为这是制裁恐惧驱动的服从。"
+      ],
+      "analysis": [
+        "文章提醒技术从业者关注官方术语更替背后的合规压力，命名变化可能影响产品文案与市场沟通。",
+        "将企业措辞变化视为言论自由受挤压的信号，有助于识别监管对技术话语的间接塑造。",
+        "该文属观点评论，SI替代AI等情节的具体背景与真实性需结合原始报道核实，不宜直接当作事实引用。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1509,
+      "analysis_truncated": false
+    }
   }
 ]
