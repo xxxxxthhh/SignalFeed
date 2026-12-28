@@ -117290,5 +117290,160 @@
       "analysis_input_chars": 1509,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "I Already Had tmux",
+    "link": "https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/",
+    "content": "<p><img src=\"https://it-notes.dragas.net/featured/terminal_htop.webp\" alt=\"A terminal screen showing htop\"></p><p>When FreeBSD became my daily system, I used to leave KDE compiling at night. The laptop was about a metre from where I slept. I wrote about this in <a href=\"/2024/10/03/i-solve-problems-eurobsdcon/\">I Solve Problems</a>, though I don't think I gave the fan enough credit. It was, in its own way, a notification system.</p>\n<p>Nowadays the machine doing the compilation can be in another country, and the laptop on my desk is only how I get to it. I can close the lid, go and do something else, and come back to the same terminal. This is how I tend to use tmux: I give the session a name, detach, and attach again later. For a long time that was about all I needed, or thought I needed. Then there are the occasions when I don't actually want to go back into the terminal. I just want to see what happened while I was away, preferably without finding out by typing into it. And I already had tmux.</p>\n<h2>A window for the build</h2>\n<p>Suppose I'm in the source directory on the build machine. I can give the session and its first window names that tell me something when I see them later. Here I've used <code>build</code> for the session and <code>compile</code> for the window. They're not terribly original names, but they are more useful to me than three sessions called 0, 1 and 2, especially when I was the one who opened them and still can't remember which is which.</p>\n<pre class=\"highlight\"><code class=\"language-sh\">tmux new-session -d -s build -n compile -c &quot;$PWD&quot;\ntmux set-option -w -t build:compile remain-on-exit on\ntmux respawn-pane -k -t build:compile.0 -c &quot;$PWD&quot; make\n</code></pre>\n\n<p>The first command starts an ordinary shell in a detached session. I set <code>remain-on-exit</code> before starting the build, then replace that shell with <code>make</code>. The <code>-k</code> really does kill whatever was in the pane, which is fine for the empty shell I just made. It is not something I'd run against an old pane just to see what happens. This example also assumes the normal pane numbering, starting at zero; if your configuration says otherwise, <code>tmux list-panes -t build:compile</code> will show you the number.</p>\n<p>After a while, from another shell on the same machine and as the same user:</p>\n<pre class=\"highlight\"><code class=\"language-sh\">tmux capture-pane -p -t build:compile.0 -S -80\ntmux display-message -p -t build:compile.0 \\\n    'exited=#{pane_dead} status=#{pane_dead_status} signal=#{pane_dead_signal}'\n</code></pre>\n\n<p>The first command prints the pane, starting up to eighty lines back in its history. It doesn't send a keystroke or require me to attach. The second tells me whether the process in the pane has exited and, when there is an exit status, what it was. If <code>exited=1</code> but <code>status</code> is empty, look at <code>signal</code>. A process killed with SIGKILL, for example, has no normal exit status. On my tmux 3.8 the signal is shown as <code>kill</code>; elsewhere you may see the number, <code>9</code>. It doesn't tell me who or what killed the process, though.</p>\n<p>I started <code>make</code> directly for a reason: if I run it at a shell prompt instead, a failed build returns me to the shell, and the pane itself is still very much alive. The blank space after the last compiler message is not an exit status, though it can be quite persuasive at half past eleven.</p>\n<h2>Keep the next bit</h2>\n<p>Sometimes the process is still going and I realise I should have saved its output. I can copy what is left in the pane history with <code>capture-pane</code>, but for the rest I can start a pipe:</p>\n<pre class=\"highlight\"><code class=\"language-sh\">tmux pipe-pane -t build:compile.0 'umask 077; cat &gt;&gt; ~/compile.log'\n</code></pre>\n\n<p>The file is on the build machine, not on the laptop where I happen to be sitting. This records new terminal output from that point, including any escape sequences the program writes; it doesn't go back and fetch the lines that were already on the screen. If the command is still going and I've collected enough, <code>tmux pipe-pane -t build:compile.0</code> closes the pipe. I use a fresh filename when I want a separate log for a run, and if I need a complete record I arrange the logging before I start. tmux can't find the beginning of a build I didn't ask it to keep.</p>\n<h2>What if I open another terminal?</h2>\n<p>I used to find this rather annoying. If I attach to the same session twice and change windows in one client, the other client changes with it. Sometimes that is exactly what I want. Sometimes I want to leave the compilation on the large screen and look at notes from the smaller one. In that case I can make another session in the same group:</p>\n<pre class=\"highlight\"><code class=\"language-sh\">tmux new-window -d -t build -n notes\ntmux new-session -d -s build-view -t build\ntmux select-window -t build:compile\ntmux select-window -t build-view:notes\n</code></pre>\n\n<p>I can attach to <code>build</code> from one terminal and to <code>build-view</code> from the other. The windows are shared, so the build is the very same process, and closing a shared window closes it for both. The current window is chosen separately in each session. I can leave the build where I can see it without having to leave both terminals there.</p>\n<p>When I've finished, <code>tmux kill-session -t build</code> closes the session. If there are no other sessions linked to its windows, that also gets rid of the pane I kept with <code>remain-on-exit</code>. If <code>build-view</code> still exists, the shared windows remain there and any running build continues. I can close that session with <code>tmux kill-session -t build-view</code> when I no longer need it. I only close the last session when the build is done.</p>\n<p>There's more in <a href=\"https://man.openbsd.org/tmux.1\">the OpenBSD tmux manual</a>, although <code>man tmux</code> on your own machine is the one to read for your installed version. These are the bits I'd miss first. A detached session still depends on the remote machine and its tmux server staying up; it isn't a service supervisor, and it won't save the scrollback across a reboot. I still like leaving a machine compiling something overnight because I want to know whether it works. I'm glad the machine no longer has to be a metre from the bed.</p>",
+    "description": "When FreeBSD became my daily system, I used to leave KDE compiling at night. The laptop was about a metre from where I slept. I wrote about this in I Solve Problems, though I don't think I gave the fan enough credit. It was, in its own way, a notification system. Nowadays the machine doing the compilation can be in another country, and the laptop on my desk is only how I get to it. I can close the lid, go and do something else, and come back to the same terminal. This is how I tend to use tmux: ",
+    "is_fulltext": true,
+    "source": "IT Notes",
+    "pub_date": "Mon, 28 Dec 2026 09:15:00 +0100",
+    "fetched_at": "2026-12-28T22:13:02.237896",
+    "url_hash": "8f5e8bc8f051ddbcde040dbe8ba02dfa",
+    "ai_enhanced": {
+      "tags": [
+        "工具",
+        "DevOps"
+      ],
+      "summary": "作者展示了如何仅用 tmux 的命名会话、remain-on-exit、capture-pane 和 pipe-pane 等能力，在不重新 attach 终端的情况下查看远程编译进度、退出状态和日志，并用会话组实现多终端共享同一编译进程。",
+      "key_points": [
+        "用命名会话与窗口配合 remain-on-exit，可在进程退出后保留窗格并查询退出码或信号。",
+        "capture-pane 能直接读取窗格历史和退出状态，无需发送按键或 attach 终端。",
+        "pipe-pane 只能记录启用之后的新输出，无法追溯已滚出屏幕的历史内容。"
+      ],
+      "analysis": [
+        "这套做法把 tmux 从单纯的终端复用器扩展为轻量级任务监控手段，适合远程构建等场景，但 tmux 不是服务管理器，无法在重启后保留滚动历史。",
+        "实践上应在启动构建前就配置好 remain-on-exit 和日志管道，否则失败状态或早期输出可能丢失；直接运行 make 而非在 shell 提示符下运行，才能让窗格死亡状态真实反映构建结果。",
+        "会话组是解决多终端查看同一任务的有效模式，但需注意关闭共享窗口会影响所有关联会话，清理时应先确认最后一个会话再关闭。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 5612,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Making Things vs. Saying Things",
+    "link": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+    "content": "<p>Here’s Sean Voisen on <a href=\"https://seanvoisen.com/now/\" >his “Now” page</a> (as of Dec. 27, 2026):</p>\n<blockquote>\n<p>This past year, however, I spent the bulk of what would have been my dedicated writing hours on experiments in building personal software using AI […] I built a lot […] but I can’t say any of it felt as rewarding as a well-written essay, journal or blog post.</p>\n</blockquote>\n<p>This vibes with my experience right now.</p>\n<p>For years I enjoyed pecking out code on side projects more than writing a blog post, probably in part because writing prose feels harder than writing code. Code feels like the easier (and <a href=\"https://notes.jim-nielsen.com/n/2026-04-20-1001/\" >lazier</a>) intellectual jaunt.</p>\n<p>Code also has a kind of tangible objectivity to its binary success/failure nature, which makes for a great (dare I say addictive) feedback loop. Contrast that with writing which is so much more subjective. You’re constantly asking yourself, “Is this good?” There’s no clear answer. But with code, you’re merely asking, “Did it run? Did it do what I want?” That’s a much easier question to answer.</p>\n<p>It reminds me of what I wrote in <a href=\"https://blog.jim-nielsen.com/2020/writing-vs-coding/\" ><em>Writing vs. Coding</em></a>:</p>\n<blockquote>\n<p>Writing prose does not possess the same “binary pass-fail parameters” as coding</p>\n</blockquote>\n<p>My conclusion at the time:</p>\n<blockquote>\n<p>Personally I think I find coding more satisfying day-to-day, writing more fulfilling year-to-year.</p>\n</blockquote>\n<p>This might be changing. Like Sean, I’m finding writing these days to be more satisfying than coding, perhaps because I’m rediscovering a kind of deep, mental flow state that I’ve lost in coding since the advent of LLMs. </p>\n<p>These days, LLMs are really good at writing code to make computers do what I want to do. But I don’t find them very good at writing prose to say what I want to say.</p>\n<hr />\n\n<p>\n  Reply via:\n  <a\n    href=\"mailto:jimniels%2Bblog@gmail.com?subject=Re:%20blog.jim-nielsen.com/2026/making-vs-saying/\"\n    >Email</a\n  >\n  · <a href=\"https://mastodon.social/@jimniels\">Mastodon</a> ·\n  <a href=\"https://bsky.app/profile/jim-nielsen.com\">Bluesky</a>\n</p>\n\n",
+    "description": "Here’s Sean Voisen on his “Now” page (as of Dec. 27, 2026): This past year, however, I spent the bulk of what would have been my dedicated writing hours on experiments in building personal software using AI […] I built a lot […] but I can’t say any of it felt as rewarding as a well-written essay, journal or blog post. This vibes with my experience right now. For years I enjoyed pecking out code on side projects more than writing a blog post, probably in part because writing prose feels harder th",
+    "is_fulltext": true,
+    "source": "Jim Nielsen’s Blog",
+    "pub_date": "Sun, 27 Dec 2026 19:00:00 GMT",
+    "fetched_at": "2026-12-28T22:12:52.867292",
+    "url_hash": "fb818d9bb20d17db7fd076b3f604c606",
+    "ai_enhanced": {
+      "tags": [
+        "AI/机器学习",
+        "职业发展"
+      ],
+      "summary": "作者借用 Sean Voisen 的经历反思：LLM 让写代码变得轻松，却使编程失去了深度心流和满足感，而写散文因其主观难度反而重新带来更强的成就感。",
+      "key_points": [
+        "Sean Voisen 将大量写作时间投入 AI 个人软件实验，但觉得不如写文章有回报。",
+        "代码有二元成败的客观反馈，写作则主观模糊，长期看写作更令人满足。",
+        "LLM 擅长写代码实现功能，却不擅长写散文表达作者想说的话。"
+      ],
+      "analysis": [
+        "这提示 AI 时代个人创造力的价值重心可能从“能做出东西”转向“能说清想法”，表达能力成为差异化优势。",
+        "对开发者而言，可把 LLM 当作编码加速器，同时刻意保留写作、反思等需要主观判断的深度练习，以维持心流与成就感。",
+        "工具越自动化，越需要警惕只追求即时反馈的浅层满足，应定期评估哪些活动带来长期 fulfillment 而非短期快感。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1695,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Top 10 posts of 2026",
+    "link": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+    "content": "<p>These have been the most popular posts on my site this year.</p>\n<ol reversed=\"\" start=\"10\">\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/03/10/sinh-arccosh/\">sinh(arccosh(x))</a>. Explains why Mathematica returns a more complicated form than expected for <code>Sinh[ArcCosh[x]]</code>.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/08/21/ancient-number-system/\">How would you know whether an ancient culture had zero?</a>. Considers how one might distinguish a conventional base-<em>b</em> system from a bijective base-<em>b</em> system or other variants.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/05/10/the-linear-algebra-of-bit-twiddling/\">The linear algebra of bit twiddling</a>. Interprets common bit operations (shifts, XOR, AND with a mask) as matrix multiplications.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/04/13/the-smallest-math-library/\">Mathematical minimalism</a>. Every elementary function can be obtained by composing a single primitive function with the constant 1.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/12/06/ed448/\">Goldilocks and Elliptic Curve Cryptography</a>. Why the Edwards curve Ed448 is more secure and faster to implement than NIST P-384.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/04/17/fp4/\">4-bit floating point FP4</a>. Reduced-precision floating-point formats used in neural-network weights.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/04/06/tofolli-gates/\">Toffoli gates are all you need</a>. The reversible Toffoli gate is universal because it can implement NAND.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/06/23/regex-everywhere/\">Regular expressions that work “everywhere”</a>. A practical common subset of regex features that are supported by GNU sed, awk, grep, and Emacs.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/09/09/formal-method-revolution/\">The part of Navier-Stokes no one is talking about</a>. Formal verification has become several orders of magnitude easier.</li>\n<li class=\"link\"><a href=\"https://www.johndcook.com/blog/2026/12/05/dlp-attack/\">Cryptography rumors are getting more specific</a>. Rumors of attacks on elliptic curve cryptography and practical implications.</li>\n</ol>The post <a href=\"https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/\">Top 10 posts of 2026</a> first appeared on <a href=\"https://www.johndcook.com/blog\">John D. Cook</a>.",
+    "description": "These have been the most popular posts on my site this year. sinh(arccosh(x)). Explains why Mathematica returns a more complicated form than expected for Sinh[ArcCosh[x]]. How would you know whether an ancient culture had zero?. Considers how one might distinguish a conventional base-b system from a bijective base-b system or other variants. The linear algebra [&#8230;] The post Top 10 posts of 2026 first appeared on John D. Cook.",
+    "is_fulltext": true,
+    "source": "John D. Cook",
+    "pub_date": "Mon, 28 Dec 2026 15:13:18 +0000",
+    "fetched_at": "2026-12-28T22:12:37.250887",
+    "url_hash": "dd0997626cd0f2429c048c8ca505f1cd",
+    "ai_enhanced": {
+      "tags": [
+        "其他",
+        "技术趋势"
+      ],
+      "summary": "文章汇总了John D. Cook博客2026年最受欢迎的十篇文章，内容涵盖数学、密码学、编程技巧与形式化验证等主题，反映出读者对跨学科技术深度内容的兴趣。",
+      "key_points": [
+        "热门文章涉及sinh(arccosh(x))化简、古文明零的识别等数学问题",
+        "位运算的线性代数解释、正则表达式通用子集等编程实用技巧上榜",
+        "椭圆曲线密码、FP4浮点格式、Toffoli门与形式化验证等前沿话题受关注"
+      ],
+      "analysis": [
+        "该榜单显示数学基础与密码学安全仍是技术读者关注的核心议题，可作为内容选题的参考方向",
+        "正则表达式通用子集和位运算矩阵化等文章强调可移植性与理论统一，提示实用技巧类内容具有长期价值",
+        "形式化验证难度大幅降低与密码学传闻的具体化，可能预示相关领域正从理论走向工程实践"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1425,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+    "link": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+    "content": "<p>It is a truth universally acknowledged that every device <em>should</em> charge via USB-C. From the tiniest sensor to the biggest laptop, USB-C is basically good enough for everything now. But, whether out of ignorance or cost cutting, lots of devices still require you to supply your own batteries.</p>\n\n<p>The good folks at EBL have sent me their solution to the problem - a set of AA batteries which can be plugged in to any USB-C power cable to top them up.</p>\n\n<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/Batteries-in-a-box.avif\" alt=\"Four AA batteries in a box.\" width=\"1024\" height=\"768\" class=\"aligncenter\">\n\n<p>These are the only battery I've seen where there charging port is on the top rather than embedded into the side.</p>\n\n<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/USB-C-port.avif\" alt=\"Battery with USB-C port on its side.\" width=\"1024\" height=\"576\" class=\"aligncenter\">\n\n<p>I suspect the USB port is on the top to stop people trying to charge them while in use.</p>\n\n<p>The box came with a brace of USB-A to C cables. They're rather short and, while their double-C is nice, aren't particularly useful. I stuck in a full \"PD\" charger and it slurped up the electrons quite happily - which isn't always the case with cheap electronics. A blue LED flashes while charging and goes solid when full. They get a little warm while charging, but not worryingly so.</p>\n\n<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/Battery-plugged-in-to-USB-C.avif\" alt=\"Plugged in with a blue LED illuminated.\" width=\"1024\" height=\"576\" class=\"aligncenter\">\n\n<p>I left it for a couple of hours and it was fully charged. My <a href=\"https://shkspr.mobi/blog/2023/10/gadget-review-plugable-usb-c-voltage-amperage-meter-240w/\">power meter</a> read 5V 0.5A, for a total of 2.5W. As the battery got close to full, it dropped to around 0.5W of charging.</p>\n\n<p>The output is nominally 1.5V. On my battery tester they registered as 1.45V, which isn't bad. A standard AA is about 1.55V.</p>\n\n<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/volt-tester.avif\" alt=\"Volt tester reading 1.45V.\" width=\"1024\" height=\"768\" class=\"aligncenter\">\n\n<p>Probably good enough for most domestic electronics Although, you might notice that the positive terminal of the battery is rather short - here it is compared to a standard AA.</p>\n\n<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/Small-positive.avif\" alt=\"Battery next to a standard AA. The USB-C battery's top terminal is noticably shorter.\" width=\"1024\" height=\"576\" class=\"aligncenter\">\n\n<p>That hasn't caused issues with any of my equipment, but it is worth noting in case you have tight tolerances.</p>\n\n<p>The label say they're 3500mAh. That would be extremely high for a normal AA battery. I suspect that's not accurate - the <a href=\"https://www.eblofficial.com/products/ebl-rechargeable-lithium-aa-batteries-usb-c\">official website</a> lists them as 2,333mAh which, again, seems a little optimistic. But the nice thing about rechargeable AAs is… who cares about their capacity? Whack them out, give them an hour on the USB-C cable, slam them back in again.</p>\n\n<p>Price is between £15 - £17 for a pack of four, depending on how favourable The Algorithm™ is feeling. At approximately four quid each, they're costlier than regular AAs. A normal non-rechargeable battery will set you back between 50p to £1 depending on brand and whether you buy in bulk.</p>\n\n<p>If you get a few recharges out of these batteries, you'll be quids in over buying regular ones.</p>\n\n<p>I've had these running in a bunch of devices, and they work really well. If you have small portable electronics and want to upgrade them to <a href=\"https://shkspr.mobi/blog/2026/07/im-a-usb-c-maximalist/\">take advantage of USB-C</a> these will do the job. They've worked in everything I've tried and, while I can't easily test their true capacity, they're quick enough to charge that I don't really care.</p>\n\n<p>Still need convincing?</p>\n\n<iframe title=\"Batteries are really good now\" width=\"620\" height=\"349\" src=\"https://www.youtube.com/embed/XhxgnM3QQVk?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen=\"\"></iframe>\n<img src=\"https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=79225&amp;HTTP_REFERER=RSS\" alt=\"\" width=\"1\" height=\"1\" loading=\"eager\">",
+    "description": "It is a truth universally acknowledged that every device should charge via USB-C. From the tiniest sensor to the biggest laptop, USB-C is basically good enough for everything now. But, whether out of ignorance or cost cutting, lots of devices still require you to supply your own batteries. The good folks at EBL have sent me their solution to the problem - a set of AA batteries which can be…",
+    "is_fulltext": true,
+    "source": "Terence Eden’s Blog",
+    "pub_date": "Mon, 28 Dec 2026 12:34:12 +0000",
+    "fetched_at": "2026-12-28T22:12:29.586625",
+    "url_hash": "fed351ff1bec926daa491745c17cb85a",
+    "ai_enhanced": {
+      "tags": [
+        "硬件",
+        "产品设计"
+      ],
+      "summary": "EBL的USB-C充电AA电池解决了传统设备仍需自备电池的问题，实测充电快、兼容性好，但标称容量存疑且价格高于普通电池。",
+      "key_points": [
+        "USB-C接口位于电池顶部而非侧面，可防止充电时误用。",
+        "支持PD充电器，约两小时充满，充电功率从2.5W降至0.5W。",
+        "标称3500mAh但官网写2333mAh，容量数据可信度存疑。"
+      ],
+      "analysis": [
+        "该产品为大量仍使用AA电池的旧设备提供了USB-C升级路径，适合不愿更换设备的用户。",
+        "顶部接口设计体现了防呆思路，但正极较短可能影响公差严格的设备，选购前需确认兼容性。",
+        "容量标注不一致提醒消费者不要轻信营销数字，实际使用中快充便利性可能比容量更重要。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 2764,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’",
+    "link": "https://www.youtube.com/watch?v=ww4C4RSbaC0",
+    "content": "\n<p>Zack Nelson posted a good 10-minute video examining over a decade of Elon Musk’s and Tesla’s bullshit about full self-driving. He brings receipts.</p>\n\n<p>I always had the sense that Musk is a bullshitter. But I had no idea that Tesla has taken $20 billion from car buyers over the years for a feature they’ve not yet and possibly never will deliver. They’ve already admitted that most of the cars for which they’ve taken money for full self-driving will never get full self-driving. Almost certainly the biggest vaporware scam in history.</p>\n\n<p>Don’t pay for features that aren’t shipping.</p>\n\n<div>\n<a  title=\"Permanent link to ‘Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’’\"  href=\"https://daringfireball.net/linked/2026/12/28/zack-nelson-tesla\">&nbsp;★&nbsp;</a>\n</div>\n\n\t",
+    "description": "",
+    "is_fulltext": true,
+    "source": "Daring Fireball",
+    "pub_date": "2026-12-28T18:07:56Z",
+    "fetched_at": "2026-12-28T22:12:23.794137",
+    "url_hash": "198bac9168665c90725e4cd9ad912173",
+    "ai_enhanced": {
+      "tags": [
+        "技术趋势",
+        "产品设计"
+      ],
+      "summary": "本文转述Zack Nelson的视频观点，批评特斯拉多年来向车主收取约200亿美元全自动驾驶功能费用却未交付，并称其为史上最大的空头承诺骗局。",
+      "key_points": [
+        "Zack Nelson发布10分钟视频，梳理马斯克与特斯拉十余年关于全自动驾驶的言论。",
+        "特斯拉已承认多数付费车辆永远不会获得全自动驾驶功能。",
+        "作者建议消费者不要为尚未交付的功能预先付费。"
+      ],
+      "analysis": [
+        "该事件凸显预付费软件功能承诺的交付风险，对车企与用户的信任关系影响深远。",
+        "若监管或集体诉讼介入，可能推动对未交付软件功能的退款与披露要求。",
+        "对消费者的实践建议是：为已上线可验证的功能付费，谨慎对待期货式软件承诺。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 587,
+      "analysis_truncated": false
+    }
   }
 ]
