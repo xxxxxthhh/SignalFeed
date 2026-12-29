@@ -117445,5 +117445,35 @@
       "analysis_input_chars": 587,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "In the Bunker With Larry David",
+    "link": "https://new.life.com/stories-details/larry-david-golf",
+    "content": "\n<p>Fun piece for Life magazine by Mike Lupica (with good photographs by Brian Karlsson):</p>\n\n<blockquote>\n  <p>In the interest of full disclosure, we originally met because of\nthe <em>Seinfeld</em> episode “The Red Dot,” from 1991. The set-up was\nthis: George Costanza — Larry’s alter ego on the show, played by\nJason Alexander — is trying to bluff his way into another job for\nwhich he is wildly unqualified, this one at Pendant Publishing. He\nhas an exchange at a holiday party with his prospective boss, Mr.\nLippman, that goes like this:</p>\n\n<blockquote>\n  <p>Mr. Lippman: “Who do you read?”</p>\n\n<p>George: “I like Mike Lupica.”</p>\n\n<p>Mr. Lippman: “Mike Lupica?”</p>\n\n<p>George: “He’s a sportswriter for the Daily News. I find him very\ninsightful.”</p>\n\n<p>Mr. Lippman: “No, no, no. I mean authors.”</p>\n</blockquote>\n</blockquote>\n\n<div>\n<a  title=\"Permanent link to ‘In the Bunker With Larry David’\"  href=\"https://daringfireball.net/linked/2026/12/28/lupica-larry-david\">&nbsp;★&nbsp;</a>\n</div>\n\n\t",
+    "description": "",
+    "is_fulltext": true,
+    "source": "Daring Fireball",
+    "pub_date": "2026-12-29T00:29:31Z",
+    "fetched_at": "2026-12-29T06:27:05.358953",
+    "url_hash": "d95865481208c448e5d8d53aea92ae40",
+    "ai_enhanced": {
+      "tags": [
+        "其他"
+      ],
+      "summary": "Daring Fireball 推荐了 Mike Lupica 为《Life》杂志撰写的 Larry David 趣味人物特写，并借《Seinfeld》“The Red Dot”一集中的台词梗说明作者与 Larry David 的渊源。",
+      "key_points": [
+        "文章是 Mike Lupica 为《Life》杂志撰写的 Larry David 人物特写，配有 Brian Karlsson 的摄影。",
+        "作者与 Larry David 的结识源于 1991 年《Seinfeld》剧集“The Red Dot”。",
+        "该集中 George 用“I like Mike Lupica”回答 Lippman 的“Who do you read?”，构成一个关于阅读对象的笑点。"
+      ],
+      "analysis": [
+        "这是一则博客推荐/链接分享，价值主要在于把名人特写与经典剧集梗串联起来，而非提供技术或行业分析。",
+        "文中引用的对白是《Seinfeld》粉丝熟悉的元幽默素材，可用于说明流行文化引用如何为人物报道增加趣味和辨识度。",
+        "材料篇幅很短，仅呈现引子部分，对 Larry David 特写本身的实质内容无法据此判断。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 740,
+      "analysis_truncated": false
+    }
   }
 ]
