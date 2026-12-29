@@ -117475,5 +117475,160 @@
       "analysis_input_chars": 740,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "One-liner for percentile annotations",
+    "link": "https://entropicthoughts.com/percentile-annotations-oneliner",
+    "content": "<p>\nWith the holidays in full swing, neither I nor my readers can take much time for\ntechnical articles. This week I present a short snippet that&rsquo;s useful for\ndealing with numeric data in the terminal.\n</p>\n\n\n\n<p>\nSometimes we have a command that produces a list of numbers, one per line. For\nexample, maybe we have extracted durations from a PostgreSQL slow query log\nwith something like\n</p>\n\n\n\n<label class=\"input\">In[1]:</label><div class=\"org-src-container\">\n<pre class=\"src src-sh\"><code>sudo journalctl -u postgresql --since -90d \\\n    | grep -oP '(?&lt;=duration: )\\d+'\n</code></pre>\n</div>\n\n\n\n<p>\nThis produces a long list of numbers. Not all that long, in my case – about 50\nnumbers – but still too long to intuit its shape. What we can do then is sort\nthe list, and then pipe it to a tiny Perl script that annotates each number with\nits percentile.\n</p>\n\n\n<p><a href=\"https://entropicthoughts.com/percentile-annotations-oneliner\">(Continue reading the full article on the web.)</a></p>\n",
+    "description": "With the holidays in full swing, neither I nor my readers can take much time for technical articles. This week I present a short snippet that&rsquo;s useful for dealing with numeric data in the terminal. Sometimes we have a command that produces a list of numbers, one per line. For example, maybe we have extracted durations from a PostgreSQL slow query log with something like In[1]: sudo journalctl -u postgresql --since -90d \\ | grep -oP '(?&lt;=duration: )\\d+' This produces a long list of numbe",
+    "is_fulltext": true,
+    "source": "Entropic Thoughts",
+    "pub_date": "Tue, 29 Dec 2026 00:00:00 +0100",
+    "fetched_at": "2026-12-29T19:47:44.169189",
+    "url_hash": "5e346bbda9ce24363501dacf93464fae",
+    "ai_enhanced": {
+      "tags": [
+        "工具",
+        "数据库"
+      ],
+      "summary": "文章介绍一种在终端中用一行命令处理数值列表的实用技巧：先将命令输出的数字排序，再通过小型 Perl 脚本为每个数字标注百分位，从而快速理解数据分布。",
+      "key_points": [
+        "示例场景是从 PostgreSQL 慢查询日志中提取 duration 数值列表",
+        "数据量约 50 个数字，虽不算多但难以凭直觉判断分布形态",
+        "核心做法是排序后用 Perl 脚本为每个数字标注其百分位"
+      ],
+      "analysis": [
+        "该方法适合在终端中快速做探索性数据分析，无需依赖完整的数据科学工具链，对运维和调试场景很实用。",
+        "文章因假期而采用短篇形式，内容仅为片段，完整实现细节需参考原文，实际使用时应关注百分位计算的边界处理。",
+        "将此类小脚本沉淀为可复用的命令行工具，可提升日志分析与性能排查的效率。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 773,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Simple VM isolation for agents on macOS",
+    "link": "https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos",
+    "content": "<p>I don&#39;t want ai agents anywhere near my SSH keys, personal files and everything else on my Mac. Looking around, people suggest various solutions like:</p>\n<ul>\n<li>separate dev machine, local or in the cloud</li>\n<li>full VM</li>\n<li>docker sandboxes</li>\n<li>trusting &quot;auto&quot; permissions</li>\n</ul>\n<p>I just wanted something lightweight and ephemeral, so I settled on using <a href=\"https://orbstack.dev/\">OrbStack</a> VMs.</p>\n<pre><code class=\"hljs language-sh\">orb create --isolated --mount ~/code ubuntu agent-box\n</code></pre><p>This gives you a Linux VM that sees only <code>~/code</code>. I installed Claude Code, Codex and T3 Code inside, copied my git config, and thought I was done. There are problems though:</p>\n<p><strong>The VM could reach my Mac&#39;s localhost.</strong> An isolated machine can still connect to servers on the Mac through <code>host.orb.internal</code>, including those that listen only on <code>localhost</code>. Every dev server, debugger and menu bar app with a local port can be reached. OrbStack documents this, but I didn&#39;t expect it from something called &quot;isolated&quot;. The fix is one more flag: <code>--isolate-network</code>. The internet still works.</p>\n<p><strong>The VM could change code that my Mac runs.</strong> For simplicity, I mounted <code>~/code</code> directly, so now an agent in the VM could edit something that my Mac host would run on the host (potentially). For example, git hooks, claude code hooks, whatever. No good way around it other than not mounting the directory and instead treating the VM as fully independent file system and clone git repos inside. For now I am mounting and taking this risk. I don&#39;t want to think about distributed systems.</p>\n<p>I didn&#39;t want to do the setup by hand again, so now there is a script: <a href=\"https://github.com/freetonik/orbcage\">orbcage</a>.</p>\n<pre><code class=\"hljs language-sh\">git <span class=\"hljs-built_in\">clone</span> https://github.com/freetonik/orbcage\n<span class=\"hljs-built_in\">cd</span> orbcage\n./orbcage up\n</code></pre><p>It asks a few questions, then creates an isolated VM and installs the tools you picked, from: Claude Code, Codex, Antigravity CLI, Pi, T3 Code, <code>gh</code>. It takes about two minutes. There are three more commands:</p>\n<ul>\n<li><code>login</code> signs you in to each service, now or later (via browser)</li>\n<li><code>doctor</code> checks that the isolation works, for example by trying to reach a real port on your Mac</li>\n<li><code>teardown</code> shows unpushed work, then deletes the VM</li>\n</ul>\n<p>To get a shell, run <code>ssh NAME@orb</code>. Apps that support remote SSH hosts can use the same address, so the interface stays on the Mac while the agents work in the VM.</p>\n<p>If you choose to install T3 code inside, the script will create a systemd user service, so the T3 instance will survive VM restarts.</p>\n<p>Few caveats:</p>\n<ul>\n<li>Network isolation works both ways: Mac can&#39;t open the VM&#39;s dev servers directly. Use a tunnel: <code>ssh -N -L 3000:localhost:3000 NAME@orb</code>.</li>\n<li><code>codex login</code> expects the browser to come back to <code>localhost:1455</code>, so it needs a tunnel too. The script opens one. The device code login doesn&#39;t need it, but some ChatGPT workspaces don&#39;t allow device codes.</li>\n<li>OrbStack&#39;s <code>Include</code> line in <code>~/.ssh/config</code> must stay above all <code>Host</code> blocks.</li>\n</ul>\n<hr>\n<p>All OrbStack machines share one kernel, and OrbStack itself says they are not a full security boundary. Agents can still read any token you give them, and they can send data to the internet. Give them a GitHub token limited to a few repos, and protect your main branches.</p>\n",
+    "description": "I don&#39;t want ai agents anywhere near my SSH keys, personal files and everything else on my Mac. Looking around, people suggest various solutions like: separate dev machine, local or in the cloud full VM docker sandboxes trusting &quot;auto&quot; permissions I just wanted something lightweight and ephemeral, so I settled on using OrbStack VMs. orb create --isolated --mount ~/code ubuntu agent-box This gives you a Linux VM that sees only ~/code. I installed Claude Code, Codex and T3 Code insid",
+    "is_fulltext": true,
+    "source": "Rakhim's blog",
+    "pub_date": "Tue, 29 Dec 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-29T19:47:37.272241",
+    "url_hash": "2195da18f57712263b7017a632c29912",
+    "ai_enhanced": {
+      "tags": [
+        "DevOps",
+        "网络安全"
+      ],
+      "summary": "作者用 OrbStack 创建轻量隔离 VM 来运行 AI 编码代理，发现仅靠 --isolated 无法阻止 VM 访问 Mac 的 localhost，需加 --isolate-network，并封装成 orbcage 脚本简化部署。",
+      "key_points": [
+        "OrbStack 的 --isolated 仅隔离文件挂载，VM 仍可通过 host.orb.internal 访问 Mac 本地端口",
+        "需额外加 --isolate-network 才能阻断双向网络访问，但互联网仍可用",
+        "直接挂载 ~/code 存在代理修改宿主机可执行代码（如 git hooks）的风险"
+      ],
+      "analysis": [
+        "文章揭示了“隔离”标签与实际安全边界之间的常见落差，提示开发者在使用容器/VM 沙箱时应验证而非信任命名。",
+        "OrbStack 所有 VM 共享内核且官方声明非完整安全边界，说明此类方案适合降低风险而非提供强隔离，敏感凭据仍需最小权限控制。",
+        "将环境搭建脚本化（orbcage）降低了重复配置成本，但挂载目录与网络隧道等权衡点仍需使用者自行评估，适合作为轻量代理沙箱的参考实践。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 3086,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Site updates",
+    "link": "https://www.johndcook.com/blog/2026/12/29/site-updates/",
+    "content": "<p>I&#8217;ve done a lot of maintenance on my site over the break. None of the changes will be consciously noticed.</p>\n<p>The biggest change has been updating the various little <a href=\"https://www.johndcook.com/blog/online-calculators/\">calculator pages</a> on the site. These now handle edge cases more robustly and the UI works a little better.</p>\n<p>&nbsp;</p>The post <a href=\"https://www.johndcook.com/blog/2026/12/29/site-updates/\">Site updates</a> first appeared on <a href=\"https://www.johndcook.com/blog\">John D. Cook</a>.",
+    "description": "I&#8217;ve done a lot of maintenance on my site over the break. None of the changes will be consciously noticed. The biggest change has been updating the various little calculator pages on the site. These now handle edge cases more robustly and the UI works a little better. &#160; The post Site updates first appeared on John D. Cook.",
+    "is_fulltext": true,
+    "source": "John D. Cook",
+    "pub_date": "Tue, 29 Dec 2026 16:57:22 +0000",
+    "fetched_at": "2026-12-29T19:47:32.224942",
+    "url_hash": "6bad5fe1030477a9d0d32cb1b8eab33c",
+    "ai_enhanced": {
+      "tags": [
+        "Web开发",
+        "工具"
+      ],
+      "summary": "作者利用假期对个人网站做了大量维护，其中最大改动是更新站内各类小型计算器页面，使其能更稳健地处理边界情况并改善交互体验。",
+      "key_points": [
+        "作者假期对网站进行了大量维护，但这些改动不会被用户有意识地注意到。",
+        "最大改动是更新站内多个小型计算器页面，而非新增功能或视觉改版。",
+        "计算器页面现在对边界情况处理更稳健，UI 也有小幅改进。"
+      ],
+      "analysis": [
+        "这类“用户无感知”的维护体现了稳健性优先的工程思路：边界情况处理往往比新功能更能减少隐性故障。",
+        "小型计算器页面通常是个人站点中交互最复杂、最易出错的模块，集中加固它们能显著提升整体可靠性。",
+        "对同类站点的实践建议是定期梳理交互型小组件，优先补齐边界输入与异常处理，再考虑界面层面的优化。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 329,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Game Review: Split Fiction ★★★☆☆",
+    "link": "https://shkspr.mobi/blog/2026/12/game-review-split-fiction/",
+    "content": "<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/SplitFiction.avif\" alt=\"Poster featuring a sci fi and fantasy game split down the middle.\" width=\"400\" height=\"226\" class=\"alignleft\">\n\n<p>Despite being broadly similar, this isn't as good as <a href=\"https://shkspr.mobi/blog/2026/03/game-review-it-takes-two/\">It Takes Two</a>.</p>\n\n<p>My aim this year was to play more <em>co-operative</em> games with my wife. So she picked up the controller to play as the hard-headed Mio while I steered the warm-hearted Zoe. Due to plot reasons, both have been sucked into a machine that wants to extract all their story ideas. Only by WORKING TOGETHER can you solve a series of mini-puzzles. You roam around either Mio's SCI-FI EPIC or Zoe's FANTASY EPIC while dodging killer robots / evil dragons (delete as appropriate). Mio moves a thing while Zoe jumps. Then Zoe presses buttons while Mio jumps. Repeat.</p>\n\n<p>The sci-fi levels look a bit Mass Effect-ish whereas the fantasy levels are a Dragon Age rip-off. Each level is pretty much \"on rails\". You can't go wandering off and exploring, the game makes you follow the trail to the next puzzle which you can only solve by <strong>working together</strong>.</p>\n\n<p>It's broadly similar to the above-mentioned It Takes Two, but the story is a lot less interesting. It's also much less playful. There's almost no whimsy - except for a brilliant side level when you're unexpectedly turned into a pair of sausages.</p>\n\n<p>There are a few stylish touches around a some of the level designs. It flicks between 2D, top down, 3D shooter, flight sim, and a dozen other genres - so you get a bit of variety. That's offset by the fact that too many of the puzzles are a bit samey.</p>\n\n<p>But it was the Boss Fights which really drained us.</p>\n\n<p>Like, I get the appeal of a good Boss Fight. Sadly, in Split Fiction they're <em>so</em> repetitive. Dodge the attack, mind the spinning blades / lasers, die repeatedly, start again. They were the moments where we rage quit and didn't get back into it for a few weeks. I've never wished so much for a \"skip battle\" button.</p>\n\n<p>Part of the problem is that, ironically, for a game all about the importance of writers - the writing is dull. There's no real emotional tension, major twists are telegraphed miles ahead, and the baddy is a cookie-cutter evil corporate raider called Rader. The constant bickering between the two protagonists doesn't really add anything enjoyable to the atmosphere and doesn't build to anything other than a clichéd \"and now they're best friends\".</p>\n\n<p>There's no replayability here. Once you've worked out the trick of each section, it's just a question of getting the timing right. Yes, it's quite good fun chatting to your gaming partner and trying to work out what order you need to do everything, and some of the levels are gorgeous, but we found it a bit of an unforgiving slog at times.</p>\n\n<p>If you can recommend any fun two player <em>co-operative</em> games - on PS5 or Switch - please let me know in the comments.</p>\n<img src=\"https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=79301&amp;HTTP_REFERER=RSS\" alt=\"\" width=\"1\" height=\"1\" loading=\"eager\">",
+    "description": "Despite being broadly similar, this isn't as good as It Takes Two. My aim this year was to play more co-operative games with my wife. So she picked up the controller to play as the hard-headed Mio while I steered the warm-hearted Zoe. Due to plot reasons, both have been sucked into a machine that wants to extract all their story ideas. Only by WORKING TOGETHER can you solve a series of…",
+    "is_fulltext": true,
+    "source": "Terence Eden’s Blog",
+    "pub_date": "Tue, 29 Dec 2026 12:34:14 +0000",
+    "fetched_at": "2026-12-29T19:47:23.623410",
+    "url_hash": "ccc8274bfad0a730249086a22c632c16",
+    "ai_enhanced": {
+      "tags": [
+        "其他",
+        "产品设计"
+      ],
+      "summary": "这篇评测认为《Split Fiction》虽与《It Takes Two》类似，但故事乏味、玩法重复、Boss战令人疲惫，整体不如前作，仅部分关卡设计和双人协作仍有乐趣。",
+      "key_points": [
+        "游戏强制双人协作解谜，但关卡线性、谜题同质化严重，缺乏探索空间。",
+        "Boss战重复度高且惩罚性强，导致作者多次愤怒退出并长时间搁置。",
+        "剧情缺乏情感张力与惊喜，主角争吵和反派塑造均显套路化。"
+      ],
+      "analysis": [
+        "该评测提醒合作游戏设计需平衡协作乐趣与挫败感，重复Boss战可能严重损害玩家留存。",
+        "线性关卡与同质化谜题虽降低上手门槛，但也削弱重玩价值和探索驱动力。",
+        "对开发者而言，叙事与玩法主题（如“写作重要性”）需真正融合，否则易显得空洞。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 2686,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be",
+    "link": "https://mbbischoff.com/radars/FB26086302/",
+    "content": "\n<p>MB Bischoff:</p>\n\n<blockquote>\n  <p>Since the introduction of custom lock screens in iOS 16, I have\nwanted the ability to create custom lock screens for my various\nFocus modes and then arrange them in an order that I understand,\nso that not only can I change between lock screens by changing\nFocuses, but also I can lock my phone, go into the lock screen\nswitcher and switch to the lock screen using my spatial memory.\nThis is impossible because as soon as you set up a lock screen, it\nis stuck in the position that it’s in. You add a new lock screen\nand you can’t reorder them. There’s simply no way to do it.\nThey’re only arranged chronologically in the order that you made\nthem. This seems like an oversight.</p>\n</blockquote>\n\n<p>Bischoff is being gentle, which makes sense — the blog post is a copy of a feedback (a.k.a. radar) filed with Apple. But when the custom Lock Screens feature first appeared in iOS 16, it was obvious that they ought to be reorder-able. <a href=\"https://daringfireball.net/linked/2022/06/13/ulanoff-federighi-dye-lock-screen\">I loved the feature right from the start</a> with the WWDC beta release, but just assumed they hadn’t gotten to a UI for rearranging the order yet. That was four years ago.</p>\n\n<p>This is a prominent example of Apple losing its grip on UI fundamentals. You can’t really call it a bug, but it’s <em>wrong</em>, and anyone with an ear for idiomatic good UI design knows that it’s wrong. It hits a sour note. It’s every bit as wrong as a bug.</p>\n\n<p>These lock screens not being reorder-able by the time iOS 16 shipped in September 2022 was the UI equivalent of shipping a misspelling typo from June. That they’re still not reorder-able today, in iOS 27.3, is like allowing a misspelling to persist for four years without fixing it. And it’s not like Lock Screens are an obscure feature. Almost every person I know customizes theirs.</p>\n\n<p>As a user, the lack of Lock Screen reorder-ability is a mild annoyance. But what it says about Apple’s internal collective ear for the fundamentals of UI design is disturbing. This is the sort of little thing Apple used to <em>always</em> get right.</p>\n\n<div>\n<a  title=\"Permanent link to ‘There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be’\"  href=\"https://daringfireball.net/linked/2026/12/29/no-way-to-rearrange-ios-lock-screens\">&nbsp;★&nbsp;</a>\n</div>\n\n\t",
+    "description": "",
+    "is_fulltext": true,
+    "source": "Daring Fireball",
+    "pub_date": "2026-12-29T19:00:37Z",
+    "fetched_at": "2026-12-29T19:47:15.174292",
+    "url_hash": "affebb75cee38e80368b6de8ed31dafe",
+    "ai_enhanced": {
+      "tags": [
+        "产品设计",
+        "移动开发"
+      ],
+      "summary": "iOS 自定义锁屏自 iOS 16 引入以来只能按创建时间排列、无法重新排序，作者认为这暴露了苹果对 UI 基础设计原则的失守。",
+      "key_points": [
+        "用户无法按个人空间记忆或使用习惯调整多个锁屏的排列顺序",
+        "锁屏只能按创建时间先后排列，新添加的锁屏位置固定不可移动",
+        "作者认为该问题虽非程序缺陷，但在 UI 设计上等同于长期未修正的拼写错误"
+      ],
+      "analysis": [
+        "锁屏重排缺失看似小问题，但反映苹果对高频功能的基础交互细节关注度下降，可能影响用户对系统整体精致度的信任",
+        "该案例说明产品设计中的“可预期性”和“用户控制感”是基础要求，功能上线时若缺失基本操作，后续补全成本会随时间上升",
+        "对产品团队的启示是：新功能发布前应检查排序、分组、重命名等基础管理操作是否完整，避免将明显缺口留到后续版本"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1988,
+      "analysis_truncated": false
+    }
   }
 ]
