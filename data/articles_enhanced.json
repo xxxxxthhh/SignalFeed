@@ -118062,5 +118062,222 @@
       "analysis_input_chars": 2309,
       "analysis_truncated": false
     }
+  },
+  {
+    "title": "Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains",
+    "link": "https://www.troyhunt.com/weekly-update-536/",
+    "content": "<img src=\"https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/vActEeNgyXo.jpg\" alt=\"Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\"><p>We&apos;re ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and I&apos;ll try and get one more video out from this end of the world with Scott so he can share the worst of it (his news dropped just before pushing this blog post). It&apos;s just so hard to predict where this will all go in the next year, largely because of the rate at which AI is accelerating everything. The current risks to encryption and the need to rapidly accelerate the move to PQC will surely feature, and it goes without saying that we&apos;ll see <em>loads </em>more data breaches, but what else? Nobody has the crystal ball on this one. We are living in interesting times.</p>\n<!--kg-card-begin: html-->\n<div><div style=\"width: 170px; display: inline-block; margin-right: 3px;\"><a href=\"https://itunes.apple.com/au/podcast/troy-hunts-weekly-update-podcast/id1176454699?ref=troy-hunt\"><img src=\"https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2018/05/Listen-on-Apple-Podcasts.svg\" alt=\"Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\"></a></div><div style=\"width: 175px; display: inline-block; margin-right: 3px;\"><a href=\"https://www.youtube.com/playlist?list=PL7LAAxaabizMAXnJe0s3xjQ30q12EVmjt&amp;ref=troyhunt.com\"><img src=\"https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2024/09/Watch-and-Listen-on-YouTube.svg\" alt=\"Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\"></a></div><div style=\"width: 118px; display: inline-block; margin-right: 3px;\"><a href=\"https://open.spotify.com/show/7jMtKFohdrw6qmz8AkLqit?ref=troy-hunt\"><img src=\"https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2019/10/spotify.svg\" class=\"kg-image\" alt=\"Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\"></a></div><div style=\"width: 120px; display: inline-block;\"><a href=\"https://omny.fm/shows/troy-hunt-weekly-update/playlists/podcast.rss?ref=troy-hunt\"><img src=\"https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2018/07/Download-via-RSS.svg\" alt=\"Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains\"></a></div><iframe width=\"100%\" height=\"480\" src=\"https://www.youtube.com/embed/vActEeNgyXo\" title=\"YouTube video player\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen loading=\"lazy\" spellcheck=\"false\"></iframe></div>\n<!--kg-card-end: html-->\n",
+    "description": "We&apos;re ending the year in an extraordinary, unprecedented time for cybersecurity. Even since recording this video, there have been some gobsmackingly bad incidents, and I&apos;ll try and get one more video out from this end of the world with Scott so he can share the worst",
+    "is_fulltext": true,
+    "source": "Troy Hunt",
+    "pub_date": "Thu, 31 Dec 2026 15:44:51 GMT",
+    "fetched_at": "2026-12-31T19:42:48.037704",
+    "url_hash": "24eb0cb02c01e4d591eef37e744e1f80",
+    "ai_enhanced": {
+      "tags": [
+        "网络安全",
+        "技术趋势"
+      ],
+      "summary": "作者认为AI正加速网络安全风险演变，加密面临威胁、PQC迁移紧迫，数据泄露将持续增多，但未来走向难以预测。",
+      "key_points": [
+        "录制视频后已发生多起严重安全事件，作者计划再发一期视频分享最糟案例。",
+        "AI加速一切是未来走向难以预测的主要原因，加密风险与PQC迁移将成焦点。",
+        "作者断言数据泄露会更多，但对其他风险形态没有明确判断。"
+      ],
+      "analysis": [
+        "AI加速攻防节奏意味着安全团队需缩短响应周期，并提前规划PQC迁移路线。",
+        "作者对数据泄露的确定性判断提示组织应持续投入泄露检测与应急演练。",
+        "材料为短评性质，具体事件与PQC建议需结合后续视频或原文细节进一步核实。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 730,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "How software development lost its way, and how we can continue to make serious software",
+    "link": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
+    "content": "As I write this, I am in a state of mourning. The world of serious software development had been declining for a long time now, but now it is near death. People are leaving our world in droves for agentic pastures new. Pastures which I think can&rsquo;t in the foreseeable future be recognized as serious software development.\nUnabridged audio version of this article (narrated by me) Here is the short version, but do read the whole thing for nuance and supporting references:",
+    "description": "As I write this, I am in a state of mourning. The world of serious software development had been declining for a long time now, but now it is near death. People are leaving our world in droves for agentic pastures new. Pastures which I think can&rsquo;t in the foreseeable future be recognized as serious software development. Unabridged audio version of this article (narrated by me) Here is the short version, but do read the whole thing for nuance and supporting references:",
+    "is_fulltext": false,
+    "source": "Bert Hubert's writings",
+    "pub_date": "Thu, 31 Dec 2026 16:45:00 +0200",
+    "fetched_at": "2026-12-31T19:42:38.277065",
+    "url_hash": "1997bb4e4ea335ae591f0a990d1f5ea1",
+    "ai_enhanced": {
+      "tags": [
+        "软件工程",
+        "技术趋势"
+      ],
+      "summary": "作者认为严肃软件开发长期衰落、如今濒临消亡，因为大量开发者正涌向以AI代理为核心的新领域，而该领域在可预见的未来难以被视为严肃的软件开发。",
+      "key_points": [
+        "作者以“哀悼”姿态开篇，将严肃软件开发的衰落描述为长期趋势而非突发事件",
+        "大量开发者正成群离开传统软件领域，转向以AI代理为核心的新方向",
+        "作者判断这些新方向在可预见的未来无法算作严肃软件开发"
+      ],
+      "analysis": [
+        "该文折射出AI代理热潮对传统工程文化认同的冲击，值得关注其对团队能力结构与职业路径选择的影响",
+        "观点带有强烈价值判断且材料仅为摘要，需阅读全文核实其“严肃软件开发”的定义与论据后再引用",
+        "对实践者的启示是：在追逐新范式的同时，应明确区分工具效率提升与工程严谨性本身，避免能力空心化"
+      ],
+      "analysis_source": "summary",
+      "analysis_input_chars": 471,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+    "link": "https://www.construction-physics.com/p/the-federal-government-should-do",
+    "content": "<p>In 2024, the National Highway Traffic Safety Administration (NHTSA) <a href=\"https://www.nhtsa.gov/sites/nhtsa.gov/files/2024-04/final-rule-automatic-emergency-braking-systems-light-vehicles_web-version.pdf\">issued a new rule</a> that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use sensors to detect if a crash is imminent and automatically hit the brakes. Most vehicles sold in the US <a href=\"https://www.nhtsa.gov/press-releases/10-automakers-equipped-most-their-2018-vehicles-automatic-emergency-braking\">already have</a> systems like this, but the new rule dictates certain performance standards and includes a set of tests that vehicles must pass. Starting in 2029, all light vehicles sold in the US <a href=\"https://www.nytimes.com/2024/04/29/business/abs-automatic-braking-nhtsa.html\">must meet</a> these new requirements.</p><p>As part of this rulemaking, the NHTSA included a cost-benefit analysis, tallying up the likely costs for manufacturers to comply with the rule and the likely benefits from reduced accidents and injuries/deaths. Per this analysis, the benefits are expected to outweigh costs by a factor of 17 to 21:</p><blockquote><p><em>The lifetime monetized net benefit of this rule is projected to be between $5.82 and $7.26 billion with a cost per equivalent life saved of between $550,000 and $680,000, which is far below the Department&#8217;s recommended value of a statistical life saved, of as $11.6 million in 2020 dollars.</em></p></blockquote><p>The NHTSA did this analysis because, <a href=\"https://www.congress.gov/crs_external_products/IF/HTML/IF12058.web.html\">since the 1970s</a>, federal agencies &#8220;have been required to consider the costs and benefits of new regulations that are expected to have large economic effects&#8221;:</p><blockquote><p><em>Cost-benefit analysis of regulations is primarily required by Executive Order (E.O.) 12866, which was issued in 1993 by President Bill Clinton and remains in effect, as amended. E.O. 12866 was largely based on President Ronald Reagan&#8217;s E.O. 12291 (1981), which required agencies to conduct cost-benefit analysis for &#8220;major&#8221; rules and required that benefits of covered regulations outweigh the costs. E.O. 12866 establishes the primary analytical requirements that are part of the federal rulemaking process, and these requirements are further informed by other executive orders, guidance from the Office of Management and Budget (OMB), and statutory mandates.</em></p></blockquote><p>Other recent examples of federal rules that included a cost-benefit analysis are the <a href=\"https://web.archive.org/web/20260213112213/https://www.epa.gov/system/files/documents/2026-02/420r26002.pdf\">EPA&#8217;s 2026 repea</a>l of vehicle greenhouse gas standards, Homeland Security&#8217;s new rules for the <a href=\"https://www.govinfo.gov/content/pkg/FR-2025-12-29/pdf/2025-23853.pdf\">H-1B visa lottery</a>, and Health and Human Services&#8217; <a href=\"https://www.federalregister.gov/documents/full_text/html/2026/11/19/2026-23429.html\">changes to HIPAA privacy standards</a>.</p><p>Ideally, a detailed cost-benefit analysis would be done for every proposed regulation, but unfortunately this isn&#8217;t the case. For instance, while &#8220;major&#8221; rules created by federal agencies require cost-benefit analysis, legislation passed by Congress does not. New legislation will be scored by the Congressional Budget Office (CBO) to estimate its impact on the federal budget, but this analysis doesn&#8217;t include the costs or the benefits to society at large. The reason I spent <a href=\"https://www.construction-physics.com/p/what-will-the-21st-century-road-to\">three</a> <a href=\"https://www.construction-physics.com/p/how-will-the-21st-century-road-to\">posts</a> doing a <a href=\"https://www.construction-physics.com/p/how-will-the-21st-century-road-to-21c\">provision-by-provision</a> analysis of the likely effects of the ROAD to Housing Act was because no one in the government had done one.</p><p>One regulatory area where such cost-benefit analysis is sorely lacking is the building code. Building codes govern the requirements for virtually any structure constructed in the US and thus have a huge influence on roughly <a href=\"https://fred.stlouisfed.org/series/TTLCONS\">$2.2 trillion</a> in annual US construction spending. But there&#8217;s very little in the way of systematic cost-benefit analysis for building code provisions.</p><p>As <a href=\"https://www.construction-physics.com/p/how-building-codes-work-in-the-us\">we&#8217;ve noted previously</a>, building codes in the US are almost entirely authored by private organizations in the form of model codes, which are then adopted by various jurisdictions (who may or may not decide to modify various provisions within them). For buildings, the most widely used building codes in the US are the International Residential Code (IRC), which governs one- and two-family dwellings, and the International Building Code (IBC), which governs larger buildings. Both of these codes are authored by the <a href=\"https://www.iccsafe.org/\">International Code Council</a> (ICC), which also produces codes for things like mechanical systems (the International Mechanical Code) and plumbing (the International Plumbing Code). Collectively, these codes are often referred to as the &#8220;I-Codes,&#8221; and they&#8217;ve been adopted in some form by most jurisdictions in the US.</p><div id=\"datawrapper-iframe\" class=\"datawrapper-wrap outer\" data-attrs=\"{&quot;url&quot;:&quot;https://datawrapper.dwcdn.net/0RHhr/1/&quot;,&quot;thumbnail_url&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/4e0828f5-a295-4eee-ba93-46e03351c36e_1220x810.png&quot;,&quot;thumbnail_url_full&quot;:&quot;https://substack-post-media.s3.amazonaws.com/public/images/41d8075f-e678-43b5-894c-57caaeab8aa4_1220x1032.png&quot;,&quot;height&quot;:506,&quot;title&quot;:&quot;US Building Codes&quot;,&quot;description&quot;:&quot;Various model building codes used in the US.&quot;,&quot;belowTheFold&quot;:true}\" data-component-name=\"DatawrapperToDOM\"><iframe id=\"iframe-datawrapper\" class=\"datawrapper-iframe\" src=\"https://datawrapper.dwcdn.net/0RHhr/1/\" width=\"730\" height=\"506\" frameborder=\"0\" scrolling=\"no\" loading=\"lazy\"></iframe><script type=\"text/javascript\">!function(){\"use strict\";window.addEventListener(\"message\",(function(e){if(void 0!==e.data[\"datawrapper-height\"]){var t=document.querySelectorAll(\"iframe\");for(var a in e.data[\"datawrapper-height\"])for(var r=0;r<t.length;r++){if(t[r].contentWindow===e.source)t[r].style.height=e.data[\"datawrapper-height\"][a]+\"px\"}}}))}();</script></div><p>Most model codes, including the I-Codes, get updated on a regular cycle. When someone proposes a change or addition to one of the I-Codes, the ICC does require an estimate of the likely cost impact of the change, but the analysis behind these estimates can often be quite thin, and a robust, economic projection of the benefits is not required. Per <a href=\"https://www.cato.org/regulation/winter-2024-2025/reforming-us-building-codes\">an analysis</a> from the Cato Institute:</p><blockquote><p><em>ICC cost impact estimates are simple to read and easy to produce, but they lack the necessary information for informed decision-making. The ICC&#8217;s weak requirements for cost analysis pave the way for rhetoric, rather than reason, to drive code changes. In response to concerns about the costs of code changes, change supporters often use facile tactics such as postulating that any saved life is invaluable and thus the proposed change is worthwhile&#8212;a tactic that often works.</em></p></blockquote><p>And in fact, the problem is even worse than this. Model codes like the IBC and IRC don&#8217;t themselves include every single design requirement for a building: many of the requirements instead live in numerous other standards that the model codes refer to. For the structural design of concrete, for instance, the IBC refers to the American Concrete Institute&#8217;s ACI 318 standard, and it&#8217;s those ACI 318 requirements that an engineer will follow when designing a concrete structure. These more specific standards have their own update cadence, and a new version of a model building code will often refer to newer versions of these standards, incorporating any changes that have been made to them. For instance, the 2024 IBC referred to the 2019 version of ACI 318, but the 2027 IBC will likely instead refer to the newer 2025 version of ACI 318.</p><p>The organizations that produce the standards referenced by model codes will often have even thinner cost-benefit analysis requirements than the ICC does &#8212; some have none at all. For example, as far as I can tell, ACI doesn&#8217;t have any sort of cost-benefit requirement for updates to ACI 318, and <a href=\"https://www.construction-physics.com/p/another-day-in-katerradise\">when I worked</a> as a structural engineer, folks would often grumble at the burdensome new requirements included in a new version of the standard.</p><p>States sometimes require some sort of consideration of the costs and benefits of adopting building codes: per Ballotpedia, <a href=\"https://ballotpedia.org/50-State_Research:_Fiscal_Analysis_in_Rulemaking\">47 of 50 states</a> require some sort of fiscal analysis for new rulemaking, which includes building code adoption. But like with ICC&#8217;s analysis, these analyses are frequently thin, and often nonexistent. For example, Rhode Island did a <a href=\"https://risos-apa-production-public.s3.amazonaws.com/BCC/13355/ADDDOC_13355_20250626103838764.pdf\">cost-benefit analysis</a> when going from the 2018 to the 2021 I-Codes, but only looked at around 40 of the more than 1300 total provision changes. Pennsylvania <a href=\"https://irrc.state.pa.us/docs/3455/AGENCY/3455FF.pdf\">noted</a> when adopting the 2021 I-Codes that it was &#8220;impossible to estimate the cost of compliance,&#8221; and Maine similarly <a href=\"https://www.maine.gov/dps/fmo/sites/maine.gov.dps.fmo/files/inline-files/FactSheetChap5.docx\">declined to estimate</a> the fiscal impact of going from the 2015 I-Codes to the 2021 version. Maryland <a href=\"https://mgaleg.maryland.gov/pubs/committee/AELR/23-042P-Regulation.pdf\">claimed</a> that going to the 2021 I-Codes would have &#8220;no economic impact,&#8221; in part because the building department worked with the industry to find simple ways to implement the stricter energy code requirements introduced in 2021.</p><p>Some organizations have tried to fill this analytical gap, with varying degrees of success. Stephen Smith and the folks at the Center for Building in North America have done an <a href=\"https://centerforbuilding.org/publication/elevators\">admirable job</a> pointing out code requirements that have a particularly <a href=\"https://www.pew.org/en/research-and-analysis/reports/2025/02/small-single-stairway-apartment-buildings-have-strong-safety-record\">poor cost-benefit ratio</a> and working diligently to get them changed. The National Association of Home Builders (NAHB), as <a href=\"https://www.construction-physics.com/p/how-do-building-codes-affect-the\">I noted previously</a>, does a <a href=\"https://www.nahb.org/advocacy/top-priorities/building-codes/construction-codes-standards-research/estimated-costs-of-building-code-changes\">cost impact analysis</a> of changes in new versions of the IRC, though it doesn&#8217;t include the benefits side of the ledger. The Pacific Northwest National Laboratory has done <a href=\"https://www.pnnl.gov/publications/national-cost-effectiveness-residential-provisions-2024-iecc\">cost-benefit analyses of various energy code requirements</a>. And in <a href=\"https://ifp.org/transit-abundance-playbook/\">IFP&#8217;s Transit Abundance Playbook</a>, I suggested <a href=\"https://ifp.org/eliminate-redundant-subway-cross-passages/\">changing subway tunnel cross-passage spacing</a> requirements on cost-benefit grounds.</p><p>But these efforts have been fairly limited and could go much further: rather than just a few of the more salient provisions, all major code requirements, both newly proposed and already existing, should be subject to thorough cost-benefit analysis. The benefits of this large-scale analysis would be large, and could potentially dramatically improve the efficiency of the construction process. It would make clear which provisions are unnecessarily burdensome and should be relaxed and where there are opportunities to create significant societal benefits by making rules stricter. For instance, increasing the stringency of air filtering and purifying requirements in certain high-occupancy buildings like schools might have <a href=\"https://ifp.org/indoor-air-quality/\">very substantial benefits</a> by reducing the spread of airborne infections.</p><p>I&#8217;m not the first person to point this out. Emily Hamilton at the Mercatus Center <a href=\"https://cato.org/regulation/winter-2024-2025/reforming-us-building-codes\">suggested in 2024</a> (in the piece published by Cato I quoted earlier) that the ICC should modify its process to have more thorough cost-benefit analysis. But given that the problem extends far beyond the boundaries of the ICC, it might be even better for this responsibility to be shouldered by the federal government. For one, this approach would make it possible to analyze the costs and benefits of all major model codes in use, not merely those produced by the ICC. It would also be much more efficient than having each state do its own separate cost-benefit analysis.</p><p>One obvious option is to make this the responsibility of the Department of Housing and Urban Development (HUD). Not only would this approach generate useful cost-benefit analyses for various building provisions, but a HUD-endorsed analysis could provide useful leverage for actually getting building requirements changed across the country. I had <a href=\"https://www.construction-physics.com/p/what-will-the-21st-century-road-to\">initially considered</a> the requirement that HUD create non-binding single-stair standards in the ROAD to Housing Act as something of a nothingburger, since many such standards already exist, but the surprisingly fierce opposition to funding this provision suggests that people perceive the HUD stamp on something as very influential.</p><p>Another possible place that this sort of analysis could live is the National Institute of Standards and Technology (NIST). NIST already does some work on building code development (mostly by <a href=\"https://www.nist.gov/laboratories/projects-programs/topic/248376\">testing various aspects of building performance</a>) and has done <a href=\"https://www.nist.gov/publications/framework-evaluate-cost-effectiveness-recovery-based-design\">a little work</a> on cost-benefit analysis for building requirements.</p><p>As I understand it, legislators are currently considering provisions that could be included in a &#8220;<a href=\"https://www.washingtonsun.com/congress/second-housing-bill-democrats\">ROAD to Housing Act 2.0</a>.&#8221; A mandate that a federal organization (whether HUD or someone else) be tasked with doing building code cost-benefit analysis would be a worthwhile inclusion.</p>",
+    "description": "In 2024, the National Highway Traffic Safety Administration (NHTSA) issued a new rule that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use sensors to detect if a crash is imminent and automatically hit the brakes.",
+    "is_fulltext": true,
+    "source": "Construction Physics",
+    "pub_date": "Thu, 31 Dec 2026 13:02:34 GMT",
+    "fetched_at": "2026-12-31T19:42:18.819194",
+    "url_hash": "d8e149856219cd063280533f4883188a",
+    "ai_enhanced": {
+      "tags": [
+        "其他",
+        "产品设计"
+      ],
+      "summary": "美国联邦机构对重大法规有成本效益分析要求，但建筑规范（I-Codes及引用标准）几乎缺乏系统分析，ICC估算薄弱且多州采纳时分析流于形式。",
+      "key_points": [
+        "NHTSA自动紧急制动规则的成本效益分析显示收益为成本的17-21倍",
+        "ICC仅要求估算成本影响，不要求稳健的经济效益预测，易被修辞驱动",
+        "IBC/IRC引用的ACI等标准更新时成本效益要求更薄甚至完全缺失"
+      ],
+      "analysis": [
+        "建筑规范影响每年约2.2万亿美元建设支出，缺乏系统成本效益分析可能导致规范变更偏向保守或象征性安全措施，推高住房与建设成本",
+        "联邦法规与国会立法的分析要求不对称，意味着建筑规范改革若依赖立法路径，可能绕过现有成本效益审查框架",
+        "实践上可推动ICC及引用标准组织建立标准化成本效益模板，并要求州级采纳时对全部条款变更进行量化评估，而非选择性抽样"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 6999,
+      "analysis_truncated": true
+    }
+  },
+  {
+    "title": "Notes from December 2026",
+    "link": "https://evanhahn.com/notes-from-december-2026/",
+    "content": "<p>Another year in the books. If you&rsquo;re here, congratulations! You made it.</p>\n<h2 id=\"goodies-from-me-this-month\">Goodies from me this month</h2>\n<ul>\n<li>\n<p>Everyone says that JavaScript has nothing to do with Java. But when you look at the two languages, they&rsquo;re actually pretty similar! I performed the forbidden comparison in <a href=\"https://evanhahn.com/java-and-javascript-are-similar-actually/\">&ldquo;Java and JavaScript are similar, actually&rdquo;</a>.</p>\n</li>\n<li>\n<p>I released <a href=\"https://evanhahn.com/helmet-9/\">version 9 of Helmet.js</a>, my Node security module, which topped 687 million downloads this year.</p>\n</li>\n<li>\n<p>At Ghost, where I work, we released <a href=\"https://ghost.org/changelog/lead-magnets/\">a new automations trigger to support lead magnets</a>.</p>\n</li>\n<li>\n<p><a href=\"https://taperzine.org/17/prime_slime.html\">&ldquo;Prime Slime&rdquo;</a> was my submission to <a href=\"https://taperzine.org/17/\">issue #17 of the online <em>Taper</em> zine</a>.</p>\n</li>\n<li>\n<p>I also penned <a href=\"https://www.zeldadungeon.net/author/evan-hahn/\">a few articles at Zelda Dungeon</a> like every month, including a couple of blurbs in our yearly <a href=\"https://www.zeldadungeon.net/zelda-dungeons-best-zelda-ever-ranking-list-2026-edition/\">&ldquo;Best Zelda Ever&rdquo; feature</a>.</p>\n</li>\n<li>\n<p>Finally, I redesigned the visuals of this website. Hopefully, it&rsquo;s now a bit cleaner with a tiny bit more personality (though it&rsquo;s still pretty sterile because I am not a designer).</p>\n</li>\n</ul>\n<h2 id=\"goodies-from-the-internet\">Goodies from the internet</h2>\n<ul>\n<li>\n<p><a href=\"https://boppreh.com/strings\">&ldquo;String operations are evil&rdquo;</a> could not be more accurate.</p>\n</li>\n<li>\n<p><a href=\"https://www.youtube.com/watch?v=7mYWbTgEGb8\">Nic Barker</a>: &ldquo;changing the design so that you don&rsquo;t even have to solve a hard problem in the first place is the core of what engineering is.&rdquo;</p>\n</li>\n<li>\n<p>Bookmarked <a href=\"https://refactoringenglish.com/blog/tech-stack-first-book/\">&ldquo;The Tech Stack for My First Book&rdquo;</a> if the authoring bug ever strikes again.</p>\n</li>\n<li>\n<p>I liked <a href=\"https://meejah.ca/blog/peer-programming\">this setup for pair programming</a>.</p>\n</li>\n<li>\n<p><a href=\"https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html\">Detecting police cars using wi-fi and bluetooth</a> is very &ldquo;using the master&rsquo;s tools to dismantle the master&rsquo;s house&rdquo;.</p>\n</li>\n<li>\n<p>Found a site where you can <a href=\"https://compend.org/\">review anything that has a Wikipedia page</a></p>\n</li>\n<li>\n<p>In the absence of good privacy legislation in the US, I was pleased by <a href=\"https://www.techdirt.com/2026/12/23/congress-hasnt-bothered-to-enact-an-internet-privacy-law-so-scotus-just-did/\">this Supreme Court ruling</a>.</p>\n</li>\n</ul>\n<p>Hope you had a good December and a great 2026!</p>\n",
+    "description": "Another year in the books. If you&rsquo;re here, congratulations! You made it. Goodies from me this month Everyone says that JavaScript has nothing to do with Java. But when you look at the two languages, they&rsquo;re actually pretty similar! I performed the forbidden comparison in &ldquo;Java and JavaScript are similar, actually&rdquo;. I released version 9 of Helmet.js, my Node security module, which topped 687 million downloads this year. At Ghost, where I work, we released a new automations",
+    "is_fulltext": true,
+    "source": "Evan Hahn",
+    "pub_date": "Thu, 31 Dec 2026 06:00:00 +0000",
+    "fetched_at": "2026-12-31T19:42:14.523202",
+    "url_hash": "d71541bbbf189d76339151ae0bdaee3b",
+    "ai_enhanced": {
+      "tags": [
+        "编程语言",
+        "Web开发"
+      ],
+      "summary": "这是 Evan Hahn 的2026年12月月度回顾，汇总了他本月的技术产出与网络收藏，核心内容包括对 Java 与 JavaScript 相似性的对比文章、Helmet.js v9 发布以及网站视觉改版。",
+      "key_points": [
+        "作者发布 Helmet.js v9，该 Node 安全模块今年下载量突破6.87亿次。",
+        "作者撰写文章讨论 Java 与 JavaScript 实际上存在不少相似之处。",
+        "作者在 Ghost 参与推出支持 lead magnets 的新自动化触发器。"
+      ],
+      "analysis": [
+        "Helmet.js 的下载量数据说明 Node 生态中安全中间件需求旺盛，维护者持续迭代对下游项目安全基线有实际影响。",
+        "Java 与 JavaScript 的对比属于反直觉话题，适合作为技术写作选题，能引发开发者对语言命名与设计渊源的讨论。",
+        "月度回顾类文章兼作个人品牌与知识管理工具，将产出与阅读收藏并置，便于读者追踪作者的技术关注面。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 1668,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆",
+    "link": "https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/",
+    "content": "<p>Problem: My gym TV doesn't have Bluetooth.</p>\n\n<p>Solution: A £14 dongle!</p>\n\n<p>This is the Essager ES-BT30 - a tiny dongle to upgrade just about any device to Bluetooth. Turn your dumb home devices into smarter home devices. It'll work on anything which has a headphone socket.</p>\n\n<img src=\"https://shkspr.mobi/blog/wp-content/uploads/2026/12/ES-BT30.webp\" alt=\"Small dongle with a colour OLED screen.\" width=\"1024\" height=\"768\" class=\"aligncenter\">\n\n<p>It's pretty simple to use - plug the 3.5mm jack into your TV's headphone socket. Plug the (included) USB-A to C cable into the TV's USB port (or any other nearby power source). Flick the switch to transmit. Done!</p>\n\n<p>The brilliant thing about this device is that it has a handy little OLED screen on it.  Lots of other BT transmitters don't, so you end up faffing around trying to pair your devices. This makes pairing a breeze. Even better, it can pair and transmit to two different headsets simultaneously. Handy if you're watching TV with a friend. It scan for headphones, displays them on the screen, there are a couple of scroll buttons for moving between item and a multifunction button to pair them.</p>\n\n<p>The UI isn't the best in the world - but it's the sort of thing you'll figure out once and then only touch again when you get a new pair of cans. You can adjust the output volume using the rocker switch - or via your headphones.</p>\n\n<p>The USB-C lead powers a small internal battery. To be honest, I didn't bother checking how long the 250mAh lasts - I just keep it wired in permanently. The cable for the audio jack is a little short for my liking, so I splurged on a £0.92 extension cable.</p>\n\n<p>In other \"I couldn't be bothered to test it\" news, it will also <em>receive</em> Bluetooth audio and send it via the audio jack. I guess that's useful if you have an old stereo or set of headphones that needs upgrading.</p>\n\n<p>I've no idea what quality audio it is broadcasting. I doubt it is LDAC, APT-X, or anything fancy. It's good enough to hear the TV over the sounds of me puffing away while exercising. At the highest volumes, there is a little electronic interference noise - but it is hard to say whether that's my crappy TV or the unit itself. The noise is inaudible while music is playing.</p>\n\n<p>For a smidgen under £15, I reckon this is a bit of a bargain - if you're lucky on AliExpress you can sometimes find it for around £11. There are <em>much</em> cheaper dongles out there, but this was the cheapest one I could find which had a screen and allowed for dual pairing.</p>\n\n<p>Now my old TV supports Bluetooth and I don't have to blast my neighbours with the sound of Kurupt FM.</p>\n<img src=\"https://shkspr.mobi/blog/wp-content/themes/edent-wordpress-theme/info/okgo.php?ID=79380&amp;HTTP_REFERER=RSS\" alt=\"\" width=\"1\" height=\"1\" loading=\"eager\">",
+    "description": "Problem: My gym TV doesn't have Bluetooth. Solution: A £14 dongle! This is the Essager ES-BT30 - a tiny dongle to upgrade just about any device to Bluetooth. Turn your dumb home devices into smarter home devices. It'll work on anything which has a headphone socket. It's pretty simple to use - plug the 3.5mm jack into your TV's headphone socket. Plug the (included) USB-A to C cable into the …",
+    "is_fulltext": true,
+    "source": "Terence Eden’s Blog",
+    "pub_date": "Thu, 31 Dec 2026 12:34:18 +0000",
+    "fetched_at": "2026-12-31T19:42:02.636063",
+    "url_hash": "758ecefa40f5a4ca92a9dd5727fadde9",
+    "ai_enhanced": {
+      "tags": [
+        "硬件",
+        "工具"
+      ],
+      "summary": "作者用14英镑的Essager ES-BT30蓝牙发射器，通过3.5mm音频口和USB供电，为无蓝牙的老电视加装蓝牙音频传输功能，认为带屏幕和双设备配对使其性价比突出。",
+      "key_points": [
+        "设备通过3.5mm耳机孔取音频、USB-C供电，开关拨到发射模式即可使用。",
+        "自带OLED屏可扫描并显示耳机列表，支持同时配对两副耳机，简化配对流程。",
+        "作者未测试续航和音频编码质量，但认为日常健身听电视足够，高音量下有轻微干扰声。"
+      ],
+      "analysis": [
+        "该方案说明老旧非智能设备可通过低成本外设获得蓝牙能力，适合不想换电视或音响的用户参考。",
+        "带屏幕和双配对是此价位少见的功能组合，提示选购蓝牙发射器时应优先关注交互与多设备支持而非仅看价格。",
+        "作者未验证编码格式与续航，实际购买前若对音质或长时间无线使用有要求，仍需自行确认规格。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 2431,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Kieran Healy: ‘Cars and Income in New York City’",
+    "link": "https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/",
+    "content": "\n<p>Come for the elucidating data visualization, stay for lines like this:</p>\n\n<blockquote>\n  <p>You can immediately see that New York City as a whole is quite\ndifferent from much of the rest of the country. Almost a third of\nvery well-off people don’t have a car. Staten Island is much more\ncomparable to the rest of the U.S. in this respect, which is of\ncourse why it should be part of New Jersey.</p>\n</blockquote>\n\n<div>\n<a  title=\"Permanent link to ‘Kieran Healy: ‘Cars and Income in New York City’’\"  href=\"https://daringfireball.net/linked/2026/12/31/healy-nyc-cars-and-income\">&nbsp;★&nbsp;</a>\n</div>\n\n\t",
+    "description": "",
+    "is_fulltext": true,
+    "source": "Daring Fireball",
+    "pub_date": "2026-12-31T14:03:15Z",
+    "fetched_at": "2026-12-31T19:41:54.225009",
+    "url_hash": "20a736698e3f4c6d5d76a7af983bba6d",
+    "ai_enhanced": {
+      "tags": [
+        "其他",
+        "产品设计"
+      ],
+      "summary": "文章介绍 Kieran Healy 关于纽约市汽车拥有率与收入关系的可视化分析，指出纽约整体与全美差异显著：近三分之一高收入者没有汽车，而斯塔滕岛更接近全美水平。",
+      "key_points": [
+        "纽约市整体汽车拥有模式与全美大部分地区明显不同。",
+        "近三成高收入纽约人没有汽车，体现城市出行结构特殊性。",
+        "斯塔滕岛在汽车拥有方面更接近全美，被作者调侃应属新泽西。"
+      ],
+      "analysis": [
+        "该分析说明收入与汽车拥有率的关系高度依赖城市环境，不能简单套用全国规律。",
+        "数据可视化能直观揭示城市内部差异，对交通政策和城市规划讨论有参考价值。",
+        "文中对斯塔滕岛的调侃属于编辑性评论，阅读时应与数据结论区分。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 384,
+      "analysis_truncated": false
+    }
+  },
+  {
+    "title": "Wake-on-LAN on a Raspberry Pi 5 (macOS only)",
+    "link": "https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/",
+    "content": "<p><a href=\"https://github.com/Cosmo/pectin\">Pectin</a> and <a href=\"https://github.com/Cam396/ProjectMalum\">Project Malum</a> (which let you run macOS on a Pi 5) both added <a href=\"https://github.com/Cosmo/pectin/blob/f2a81c1c2155b6d518d06073fb5ff000316802bc/docs/runtime.md#sleep\">Sleep</a> and <a href=\"https://github.com/Cosmo/pectin/blob/f2a81c1c2155b6d518d06073fb5ff000316802bc/docs/runtime.md#wake-on-lan\">Wake-on-LAN</a> support.</p>\n<figure class=\"insert-image\"><img src=\"https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/macos-sleep-menu-item.jpeg\"\n\t\t\talt=\"macOS Sleep menu item selected on Pi 5 running Pectin\" width=\"700\" height=\"auto\">\n</figure>\n\n<p>Wake-on-LAN (WoL) allows computers to be woken from sleep (or in some cases, booted from poweroff) when a 'magic packet' is sent to the computer's Ethernet port.</p>\n<p>The Raspberry Pi 5's RP1 chip can be powered even when the main SoC is powered down, and is where the Ethernet 'GEM' is located, which responds to these packets.</p>",
+    "description": "Pectin and Project Malum (which let you run macOS on a Pi 5) both added Sleep and Wake-on-LAN support. Wake-on-LAN (WoL) allows computers to be woken from sleep (or in some cases, booted from poweroff) when a 'magic packet' is sent to the computer's Ethernet port. The Raspberry Pi 5's RP1 chip can be powered even when the main SoC is powered down, and is where the Ethernet 'GEM' is located, which responds to these packets.",
+    "is_fulltext": true,
+    "source": "Jeff Geerling",
+    "pub_date": "Thu, 31 Dec 2026 09:30:00 -0600",
+    "fetched_at": "2026-12-31T19:41:52.736243",
+    "url_hash": "0b7f6d44b3cb9e347d927def9d615cd9",
+    "ai_enhanced": {
+      "tags": [
+        "硬件",
+        "开源项目"
+      ],
+      "summary": "Pectin和Project Malum两个项目为树莓派5上的macOS加入了睡眠与Wake-on-LAN支持，使Pi 5可在主SoC断电时通过网络魔术包唤醒。",
+      "key_points": [
+        "Pectin与Project Malum均新增了睡眠和Wake-on-LAN功能。",
+        "WoL通过向以太网口发送魔术包实现从睡眠或关机状态唤醒。",
+        "Pi 5的RP1芯片在主SoC断电时仍可供电，以太网GEM位于其中并响应魔术包。"
+      ],
+      "analysis": [
+        "该功能让树莓派5上的macOS具备接近桌面Mac的远程唤醒体验，对无头部署和远程管理场景有实用价值。",
+        "RP1独立供电并负责以太网响应是Pi 5能实现WoL的硬件基础，说明外设芯片设计对低层电源管理功能有直接影响。",
+        "由于材料仅提及macOS支持且未给出配置细节，实际部署前需查阅项目文档确认网卡、电源和固件配置要求。"
+      ],
+      "analysis_source": "fulltext",
+      "analysis_input_chars": 435,
+      "analysis_truncated": false
+    }
   }
 ]
